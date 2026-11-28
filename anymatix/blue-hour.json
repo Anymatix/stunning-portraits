@@ -1,9 +1,56 @@
 {
   "elements": {
-    "5d00ed19-3d15-4388-8022-25b372fedcad": {
+    "e24b61a3-58a1-4c04-8b49-a9be05dac3bc": {
+      "name": "Prompt",
+      "label": "basic",
+      "expression": {
+        "value": {
+          "immediate": "A casual snapshot of a young woman with a short bob and a camel trench coat on a bridge in Prague at blue hour, city lights coming on behind her, natural and candid, no text.",
+          "type": "text"
+        }
+      },
+      "folded": true
+    },
+    "766f0bc5-a312-4f12-b8f2-7d155b41a4b9": {
+      "name": "Negative Prompt",
+      "label": "config",
+      "expression": {
+        "value": {
+          "immediate": "",
+          "type": "text"
+        }
+      },
+      "folded": true
+    },
+    "ad855d11-9d92-4dab-8a46-40a246ca4d99": {
+      "name": "Seed",
+      "label": "config",
+      "expression": {
+        "value": {
+          "immediate": "1014303475",
+          "type": "seed"
+        }
+      },
+      "folded": true
+    },
+    "8672d968-8cd7-4cf9-a0bc-93b1e4a91cd3": {
+      "name": "Fast",
+      "label": "config",
+      "description": "Four steps with the distilled LoRA; off runs the full fifty.",
+      "tags": [
+        "view:toolbar"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "true",
+          "type": "boolean"
+        }
+      },
+      "folded": true
+    },
+    "3c087cdb-1f1e-4a2a-9033-cf9c01058052": {
       "name": "Resolution",
       "label": "config",
-      "description": "Choose output size preset.",
       "tags": [
         "view:toolbar"
       ],
@@ -32,360 +79,9 @@
       },
       "folded": true
     },
-    "2db08d37-7e72-42d7-878c-5b67c2afd88d": {
-      "name": "CLIP URL",
-      "label": "advanced",
-      "description": "Text encoder download URL.",
-      "tags": [
-        "name:qwen_3_4b",
-        "base:z-image"
-      ],
-      "expression": {
-        "value": {
-          "immediate": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/08d04455279082882deaabc8d0d09fc914c071e1/split_files/text_encoders/qwen_3_4b.safetensors",
-          "type": "url/text_encoders"
-        }
-      },
-      "folded": true
-    },
-    "c0b4c04e-423d-4806-bb19-322d8d4e3e81": {
-      "name": "Fetch CLIP",
-      "label": "advanced",
-      "description": "Download the text encoder.",
-      "expression": {
-        "method": "AnymatixFetcher",
-        "args": {
-          "url": "2db08d37-7e72-42d7-878c-5b67c2afd88d"
-        }
-      },
-      "folded": true
-    },
-    "d1f81d6b-ddcd-46d3-a650-cfc4b3601662": {
-      "name": "Load CLIP",
-      "label": "advanced",
-      "description": "Load the text encoder.",
-      "expression": {
-        "method": "AnymatixCLIPLoader",
-        "args": {
-          "clip_name": "c0b4c04e-423d-4806-bb19-322d8d4e3e81"
-        }
-      },
-      "folded": true
-    },
-    "8f11cecf-f341-4599-aece-f46d9869edc3": {
-      "name": "VAE URL",
-      "label": "advanced",
-      "description": "VAE download URL.",
-      "tags": [
-        "name:ae",
-        "base:z-image"
-      ],
-      "expression": {
-        "value": {
-          "immediate": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/08d04455279082882deaabc8d0d09fc914c071e1/split_files/vae/ae.safetensors",
-          "type": "url/vae"
-        }
-      },
-      "folded": true
-    },
-    "3f7fc3f5-26a7-43fe-b6ee-a105be04f64b": {
-      "name": "Fetch VAE",
-      "label": "advanced",
-      "description": "Download the VAE.",
-      "expression": {
-        "method": "AnymatixFetcher",
-        "args": {
-          "url": "8f11cecf-f341-4599-aece-f46d9869edc3"
-        }
-      },
-      "folded": true
-    },
-    "08b70f6c-cf95-4d18-8a70-c6e3c1ce4f74": {
-      "name": "Load VAE",
-      "label": "advanced",
-      "description": "Load the VAE.",
-      "expression": {
-        "method": "AnymatixVAELoader",
-        "args": {
-          "vae_name": "3f7fc3f5-26a7-43fe-b6ee-a105be04f64b"
-        }
-      },
-      "folded": true
-    },
-    "5f23468c-f313-45cf-8cb5-b5e5290b62d9": {
-      "name": "Prompt",
-      "label": "basic",
-      "description": "Describe the image to create.",
-      "expression": {
-        "value": {
-          "immediate": "A young woman with a short bob and a camel trench coat on a bridge in Prague at blue hour, the city lights coming on behind her, cool blue sky and warm light on her face, 85mm, elegant editorial portrait.",
-          "type": "text"
-        }
-      },
-      "folded": true
-    },
-    "de5febbc-10a1-4eb5-bd75-36c326447bb2": {
-      "name": "Trigger Words",
-      "label": "advanced",
-      "description": "The words the LoRA adds to the prompt: Replace trigger words when it holds any, else the model's own.",
-      "expression": {
-        "method": "LoraTriggerWords",
-        "args": {
-          "lora": "a61d6026-6b56-4305-ad9d-9452d960ff98",
-          "replace": "f8d85018-ceda-4a4a-aa1f-2d5a62816272"
-        }
-      },
-      "folded": true
-    },
-    "9f746d4d-b810-4641-90d6-62effd517331": {
-      "name": "Prompt with Trigger Words",
-      "label": "advanced",
-      "description": "The trigger words, then the prompt. The prompt itself is never rewritten.",
-      "expression": {
-        "method": "TextJoin",
-        "args": {
-          "first": "de5febbc-10a1-4eb5-bd75-36c326447bb2",
-          "second": "5f23468c-f313-45cf-8cb5-b5e5290b62d9"
-        }
-      },
-      "folded": true
-    },
-    "e441b20a-155f-47d9-af5e-1aadcdb84da8": {
-      "name": "Selected Prompt",
-      "label": "advanced",
-      "description": "The prompt, with the LoRA's trigger words or not.",
-      "expression": {
-        "method": "Selector",
-        "args": {
-          "switch": "3581a04e-6752-41d8-9683-3d392bee93e2",
-          "on_false": "5f23468c-f313-45cf-8cb5-b5e5290b62d9",
-          "on_true": "9f746d4d-b810-4641-90d6-62effd517331"
-        }
-      },
-      "folded": true
-    },
-    "023beadc-b549-4245-b169-099c1fb3539b": {
-      "name": "Encode Prompt",
-      "label": "advanced",
-      "description": "Encode the prompt for sampling.",
-      "expression": {
-        "method": "CLIPTextEncode",
-        "args": {
-          "text": "e441b20a-155f-47d9-af5e-1aadcdb84da8",
-          "clip": "d1f81d6b-ddcd-46d3-a650-cfc4b3601662"
-        }
-      },
-      "folded": true
-    },
-    "8cb4a319-c5c7-4b7b-9c00-5f57f25150e9": {
-      "name": "Conditioning Zero Out",
-      "label": "advanced",
-      "description": "Create empty negative conditioning.",
-      "expression": {
-        "method": "ConditioningZeroOut",
-        "args": {
-          "conditioning": "023beadc-b549-4245-b169-099c1fb3539b"
-        }
-      },
-      "folded": true
-    },
-    "0f98c5be-9ce9-4631-80b7-a92c1f6b2db7": {
-      "name": "Model",
-      "label": "config",
-      "description": "The model this card runs on.",
-      "tags": [
-        "base:z-image",
-        "kind:diffusion_model",
-        "name:z_image_turbo_bf16"
-      ],
-      "expression": {
-        "value": {
-          "immediate": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/08d04455279082882deaabc8d0d09fc914c071e1/split_files/diffusion_models/z_image_turbo_bf16.safetensors",
-          "type": "url/diffusion_model"
-        }
-      },
-      "folded": true
-    },
-    "d51b21ba-2715-4b1b-9910-3a7b8616d15f": {
-      "name": "Fetch Model",
-      "label": "advanced",
-      "description": "Download the diffusion model.",
-      "expression": {
-        "method": "AnymatixFetcher",
-        "args": {
-          "url": "0f98c5be-9ce9-4631-80b7-a92c1f6b2db7"
-        }
-      },
-      "folded": true
-    },
-    "1ec3f1af-4ed1-4fb3-9c88-a491dea2edd5": {
-      "name": "Load Model",
-      "label": "advanced",
-      "description": "Load the diffusion model.",
-      "expression": {
-        "method": "AnymatixUNETLoader",
-        "args": {
-          "unet_name": "d51b21ba-2715-4b1b-9910-3a7b8616d15f"
-        }
-      },
-      "folded": true
-    },
-    "3ca463c6-2168-4fad-949e-dde93b78594c": {
-      "name": "Batch Size",
-      "label": "hidden",
-      "description": "Deprecated and hidden. Several images per run share one address, so the card can only show one of them and you cannot choose which. Run again instead — each run gives a new seed.",
-      "expression": {
-        "value": {
-          "immediate": "1",
-          "type": "count"
-        }
-      },
-      "folded": true
-    },
-    "2d5d2264-7f13-4d96-8106-662fa1f77600": {
-      "name": "Empty SD3 Latent Image",
-      "label": "advanced",
-      "description": "Create the starting latent image.",
-      "expression": {
-        "method": "EmptySD3LatentImage",
-        "args": {
-          "width": {
-            "id": "5d00ed19-3d15-4388-8022-25b372fedcad",
-            "slot": "width"
-          },
-          "height": {
-            "id": "5d00ed19-3d15-4388-8022-25b372fedcad",
-            "slot": "height"
-          },
-          "batch_size": "3ca463c6-2168-4fad-949e-dde93b78594c"
-        }
-      },
-      "folded": true
-    },
-    "647acc3a-5b1c-40d6-bb60-2b3afc164881": {
-      "name": "Shift",
-      "label": "advanced",
-      "description": "Sampling shift for this model.",
-      "expression": {
-        "value": {
-          "immediate": "3",
-          "type": "number"
-        }
-      },
-      "folded": true
-    },
-    "b886f6bf-d0ad-404f-aed5-27df5d10c961": {
-      "name": "Apply Model Sampling",
-      "label": "advanced",
-      "description": "Apply model-specific sampling settings.",
-      "expression": {
-        "method": "ModelSamplingAuraFlow",
-        "args": {
-          "model": "978486e6-096a-435f-a91d-ac68b99c7498",
-          "shift": "647acc3a-5b1c-40d6-bb60-2b3afc164881"
-        }
-      },
-      "folded": true
-    },
-    "cc712edc-b0df-41b6-b3e5-0bf250ea1c1f": {
-      "name": "Seed",
-      "label": "config",
-      "description": "Controls random variation.",
-      "expression": {
-        "value": {
-          "immediate": "1087179864",
-          "type": "seed"
-        }
-      },
-      "folded": true
-    },
-    "a3f8915b-beeb-4860-995e-ee254405a99a": {
-      "name": "Steps",
-      "label": "config",
-      "description": "Number of sampling steps.",
-      "expression": {
-        "value": {
-          "immediate": "9",
-          "type": "count"
-        }
-      },
-      "folded": true
-    },
-    "0d44ba79-e09e-4a55-b33b-2ba6aa430b33": {
-      "name": "Guidance",
-      "label": "advanced",
-      "description": "Prompt guidance strength.",
-      "expression": {
-        "value": {
-          "immediate": "1",
-          "type": "cfg"
-        }
-      },
-      "folded": true
-    },
-    "aa03cdb5-0c85-43d4-9030-3a25f30f0dd4": {
-      "name": "Sampler",
-      "label": "advanced",
-      "description": "Sampling algorithm.",
-      "expression": {
-        "value": {
-          "immediate": "res_multistep",
-          "type": "sampler"
-        }
-      },
-      "folded": true
-    },
-    "05a2af78-641b-4c43-9392-0004fb2ca5fe": {
-      "name": "Scheduler",
-      "label": "advanced",
-      "description": "Sampling schedule.",
-      "expression": {
-        "value": {
-          "immediate": "simple",
-          "type": "scheduler"
-        }
-      },
-      "folded": true
-    },
-    "0a0fb49a-4e5f-49e5-823a-4384e4bbfd64": {
-      "name": "Sample Latents",
-      "label": "advanced",
-      "description": "Generate the image latents.",
-      "expression": {
-        "method": "KSampler",
-        "args": {
-          "model": "b886f6bf-d0ad-404f-aed5-27df5d10c961",
-          "positive": "023beadc-b549-4245-b169-099c1fb3539b",
-          "negative": "8cb4a319-c5c7-4b7b-9c00-5f57f25150e9",
-          "latent_image": "2d5d2264-7f13-4d96-8106-662fa1f77600",
-          "seed": "cc712edc-b0df-41b6-b3e5-0bf250ea1c1f",
-          "steps": "a3f8915b-beeb-4860-995e-ee254405a99a",
-          "cfg": "0d44ba79-e09e-4a55-b33b-2ba6aa430b33",
-          "sampler_name": "aa03cdb5-0c85-43d4-9030-3a25f30f0dd4",
-          "scheduler": "05a2af78-641b-4c43-9392-0004fb2ca5fe",
-          "denoise": "f6a65046-b047-4f62-8ed0-bf51cc7f18ce"
-        }
-      },
-      "folded": true
-    },
-    "c720dd03-56ae-45cd-b012-730b753be07c": {
-      "name": "Image",
-      "label": "basic",
-      "description": "Generated image.",
-      "tags": [],
-      "expression": {
-        "method": "VAEDecode",
-        "args": {
-          "samples": "0a0fb49a-4e5f-49e5-823a-4384e4bbfd64",
-          "vae": "08b70f6c-cf95-4d18-8a70-c6e3c1ce4f74"
-        }
-      },
-      "folded": true
-    },
-    "3581a04e-6752-41d8-9683-3d392bee93e2": {
+    "2e003795-54e3-4c01-8f8f-72bf5107c8f5": {
       "name": "Use LoRA",
       "label": "config",
-      "description": "Apply a LoRA on top of the base model.",
       "tags": [
         "view:toolbar"
       ],
@@ -397,27 +93,26 @@
       },
       "folded": true
     },
-    "a61d6026-6b56-4305-ad9d-9452d960ff98": {
+    "35eb0c27-3a93-4ecd-bb05-d9cd342df3e7": {
       "name": "LoRA URL",
       "label": "basic",
-      "description": "LoRA download URL.",
       "tags": [
         "kind:lora",
-        "base:z-image",
-        "view:toolbar"
+        "base:moss-image",
+        "view:toolbar",
+        "name:MOSS-Image-Gouache-LoRA-ComfyUI"
       ],
       "expression": {
         "value": {
-          "immediate": "https://civitai.com/api/download/models/2487316?type=Model&format=SafeTensor",
+          "immediate": "https://huggingface.co/axiomofmind/Moss-image-gouache-lora/resolve/63f1d3fa77623c5198714f43f33be30632b9cb44/MOSS-Image-Gouache-LoRA-ComfyUI.safetensors",
           "type": "url/lora"
         }
       },
       "folded": true
     },
-    "bf49de3f-f0f0-46d7-a0c2-200be2885525": {
+    "b8ef061e-87a2-428b-8cd4-a223fef66791": {
       "name": "LoRA Strength",
       "label": "config",
-      "description": "How strongly the LoRA is applied.",
       "expression": {
         "value": {
           "immediate": "1",
@@ -426,7 +121,7 @@
       },
       "folded": true
     },
-    "f8d85018-ceda-4a4a-aa1f-2d5a62816272": {
+    "1febccaa-6d49-4be8-8f62-2c74a6759749": {
       "name": "Replace trigger words",
       "label": "config",
       "description": "Leave empty to use the model's own trigger words.",
@@ -438,72 +133,98 @@
       },
       "folded": true
     },
-    "9df6ac69-fab1-41b0-8e6f-008c70280cc3": {
-      "name": "Fetch LoRA",
-      "label": "advanced",
-      "description": "Download the LoRA.",
-      "tags": [],
-      "expression": {
-        "method": "AnymatixFetcher",
-        "args": {
-          "url": "a61d6026-6b56-4305-ad9d-9452d960ff98"
-        }
-      },
-      "folded": true
-    },
-    "0da479f0-1fb8-4147-80b9-924f2fe0a475": {
-      "name": "Apply LoRA",
-      "label": "advanced",
-      "description": "Apply the LoRA to the model.",
-      "tags": [],
-      "expression": {
-        "method": "AnymatixLoraLoaderModelOnly",
-        "args": {
-          "model": "1ec3f1af-4ed1-4fb3-9c88-a491dea2edd5",
-          "lora_name": "9df6ac69-fab1-41b0-8e6f-008c70280cc3",
-          "strength_model": "bf49de3f-f0f0-46d7-a0c2-200be2885525"
-        }
-      },
-      "folded": true
-    },
-    "978486e6-096a-435f-a91d-ac68b99c7498": {
-      "name": "Selected Model",
-      "label": "advanced",
-      "description": "The model, with the LoRA applied or not.",
-      "tags": [],
-      "expression": {
-        "method": "Selector",
-        "args": {
-          "switch": "3581a04e-6752-41d8-9683-3d392bee93e2",
-          "on_false": "1ec3f1af-4ed1-4fb3-9c88-a491dea2edd5",
-          "on_true": "0da479f0-1fb8-4147-80b9-924f2fe0a475"
-        }
-      },
-      "folded": true
-    },
-    "f6a65046-b047-4f62-8ed0-bf51cc7f18ce": {
-      "name": "Denoise",
-      "label": "advanced",
-      "description": "How strongly to redraw the latent.",
-      "tags": [],
+    "a6200b78-a76d-4a3a-ab93-8012f6ba6a9a": {
+      "name": "Model",
+      "label": "hidden",
+      "tags": [
+        "base:moss-image",
+        "kind:diffusion_model",
+        "name:moss_image_sft_bf16"
+      ],
       "expression": {
         "value": {
-          "immediate": "1",
-          "type": "strength"
+          "immediate": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/3284a1dbb351e3396d70f39f2a71cbf6ed2ef1bb/diffusion_models/moss_image_sft_bf16.safetensors",
+          "type": "url/diffusion_model"
         }
       },
       "folded": true
     },
-    "5e6f2547-6ab1-4978-b16b-e01aefd43d2c": {
+    "13becc0e-b630-4592-9962-8c76474bdd3a": {
+      "name": "Fast LoRA",
+      "label": "hidden",
+      "tags": [
+        "base:moss-image",
+        "kind:lora",
+        "name:moss_image_sft_4step_v2.0"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/akhaliq/MOSS-Image-SFT-4-steps/resolve/2ded95c37a029360245926fe72e475e30039bbfb/moss_image_sft_4step_v2.0.safetensors",
+          "type": "url/lora"
+        }
+      },
+      "folded": true
+    },
+    "527fd38a-e9af-485d-8f1a-e0193868c311": {
+      "name": "Text Encoder",
+      "label": "hidden",
+      "tags": [
+        "kind:text_encoders",
+        "base:moss-image",
+        "name:qwen3.5_9b_int8_convrot"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/3284a1dbb351e3396d70f39f2a71cbf6ed2ef1bb/text_encoders/qwen3.5_9b_int8_convrot.safetensors",
+          "type": "url/text_encoders"
+        }
+      },
+      "folded": true
+    },
+    "263b4371-8fe6-4ba2-bb09-61d8363d0824": {
+      "name": "VAE",
+      "label": "hidden",
+      "tags": [
+        "kind:vae",
+        "base:moss-image",
+        "name:flux2-vae"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/3284a1dbb351e3396d70f39f2a71cbf6ed2ef1bb/vae/flux2-vae.safetensors",
+          "type": "url/vae"
+        }
+      },
+      "folded": true
+    },
+    "4e6d8089-30a4-4f80-97b3-cb35509360a3": {
       "name": "Image",
-      "description": "Generated image.",
       "tags": [
         "view:output"
       ],
       "expression": {
-        "method": "ViewImage",
+        "method": "#library/engines/moss-image@1",
         "args": {
-          "image": "c720dd03-56ae-45cd-b012-730b753be07c"
+          "prompt": "e24b61a3-58a1-4c04-8b49-a9be05dac3bc",
+          "negative-prompt": "766f0bc5-a312-4f12-b8f2-7d155b41a4b9",
+          "seed": "ad855d11-9d92-4dab-8a46-40a246ca4d99",
+          "fast": "8672d968-8cd7-4cf9-a0bc-93b1e4a91cd3",
+          "width": {
+            "id": "3c087cdb-1f1e-4a2a-9033-cf9c01058052",
+            "slot": "width"
+          },
+          "height": {
+            "id": "3c087cdb-1f1e-4a2a-9033-cf9c01058052",
+            "slot": "height"
+          },
+          "use-lora": "2e003795-54e3-4c01-8f8f-72bf5107c8f5",
+          "lora-url": "35eb0c27-3a93-4ecd-bb05-d9cd342df3e7",
+          "lora-strength": "b8ef061e-87a2-428b-8cd4-a223fef66791",
+          "replace-trigger-words": "1febccaa-6d49-4be8-8f62-2c74a6759749",
+          "model": "a6200b78-a76d-4a3a-ab93-8012f6ba6a9a",
+          "fast-lora": "13becc0e-b630-4592-9962-8c76474bdd3a",
+          "text-encoder": "527fd38a-e9af-485d-8f1a-e0193868c311",
+          "vae": "263b4371-8fe6-4ba2-bb09-61d8363d0824"
         }
       },
       "folded": true
@@ -511,16 +232,15 @@
   },
   "name": "Blue hour",
   "tags": [
-    "quality:5",
-    "speed:5",
+    "base:moss-image",
     "is:simple"
   ],
-  "guide": "# z-image turbo\n\nA modern model that reads plain description. It runs on mid-size machines and is quite fast: the one to reach for in everyday tasks.\n\n**Why this one** — it is the quickest full-quality path in the library: nine\nsteps at Guidance 1, so there is no second pass per step and no negative\nprompt to write. It is the right default for exploring, for iterating on a\ncomposition, and for anything you will run twenty times before you keep one.\n\n**Why not** — being distilled is also its limit. Guidance is pinned at 1, so\nwhen it misreads you there is no adherence dial to turn: your only lever is\nthe wording. There is no negative prompt to suppress something you do not\nwant, and the LoRA ecosystem for z-image is small next to SD 1.5 or SDXL. For legible text inside the picture use **Qwen Image 2.1**; for drawn and anime work\nuse **NetaYume Lumina**.\n\n## How to prompt it\n\nWrite one flowing description, not a list of tags. z-image follows sentences.\n\nPut things in this order and it rarely misreads you:\n\n1. **who or what** — \"a young woman\", \"a glass bottle on wet stone\"\n2. **where** — the setting, in a phrase\n3. **light** — this is the lever that makes an image look expensive\n4. **camera** — \"85mm\", \"shallow depth of field\", \"shot from below\"\n\nSkip the quality words. \"masterpiece, best quality, 8k\" does nothing here;\nthe model is not tag-trained. Describing the light does far more.\n\n## Guidance stays at 1\n\nThis is a turbo model: it is distilled to run without classifier-free\nguidance. Raising Guidance will not sharpen prompt adherence, it will burn\nthe image. Leave it, and change the words instead.\n\n## What to turn first\n\n- **Steps** — 9 is the sweet spot. Below 6 the image falls apart; above 15\n  costs time and gives almost nothing.\n- **Seed** — the rerun button reseeds. When a composition is nearly right,\n  rerun a few times before touching anything else.\n- **Guidance** stays at 1, whatever your instinct says.\n",
-  "subtitle": "All-rounder",
+  "guide": "# Moss Image\n\nMake an image from a sentence with MOSS-Image, an open model that is good at legible text\nin the picture. Fast by default: four steps.\n\n**Why this one** — text rendering. Signs, menus, posters and labels come out spelled as\nwritten, which most open models still get wrong.\n\n**Why not** — the first run downloads about 21 GB, and it needs a large graphics card.\n**Fast** off is the model's own 50-step path: slower, and closer to what OpenMOSS publishes.\n\n## How to prompt it\n\nWrite plain sentences: the subject, where it is, the light, and any text in double quotes,\nexactly as it should be spelled. Keep the quoted text short; one or two lines read best.\n\nA worked example: *A hand-painted wooden sign outside a seaside bakery that reads \"MORNING\nBREAD\" in cream letters, a basket of loaves below it, early light, photographic.*\n\n**Use LoRA** is off: the card runs the model alone. Turn it on to add the LoRA in\n**LoRA URL** — it ships a vintage gouache illustration style; pick any MOSS-Image LoRA\ninstead. Its trigger word is `moss_vgouache_style`: put it in **Replace trigger words**.\n\n## Credits\n\nMOSS-Image by the OpenMOSS team (Apache-2.0), loaded from Comfy-Org's ComfyUI repack.\nThe four-step distillation LoRA is akhaliq's MOSS-Image-SFT-4-steps (Apache-2.0); the\nGouache style LoRA is axiomofmind's Moss-image-gouache-lora (Apache-2.0).\nThe text encoder is Qwen3.5-9B by the Qwen team (Apache-2.0); the VAE is FLUX.2's by\nBlack Forest Labs (Apache-2.0).\n",
+  "subtitle": "Moss Image",
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795849400128,
+  "mtime": 1795855052430,
   "external": true,
-  "sortMtime": 1795849377574
+  "sortMtime": 1795854742374
 }

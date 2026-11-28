@@ -236,7 +236,7 @@
     "is:simple"
   ],
   "guide": "# Moss Image\n\nMake an image from a sentence with MOSS-Image, an open model that is good at legible text\nin the picture. Fast by default: four steps.\n\n**Why this one** — text rendering. Signs, menus, posters and labels come out spelled as\nwritten, which most open models still get wrong.\n\n**Why not** — the first run downloads about 21 GB, and it needs a large graphics card.\n**Fast** off is the model's own 50-step path: slower, and closer to what OpenMOSS publishes.\n\n## How to prompt it\n\nWrite plain sentences: the subject, where it is, the light, and any text in double quotes,\nexactly as it should be spelled. Keep the quoted text short; one or two lines read best.\n\nA worked example: *A hand-painted wooden sign outside a seaside bakery that reads \"MORNING\nBREAD\" in cream letters, a basket of loaves below it, early light, photographic.*\n\n**Use LoRA** is off: the card runs the model alone. Turn it on to add the LoRA in\n**LoRA URL** — it ships a vintage gouache illustration style; pick any MOSS-Image LoRA\ninstead. Its trigger word is `moss_vgouache_style`: put it in **Replace trigger words**.\n\n## Credits\n\nMOSS-Image by the OpenMOSS team (Apache-2.0), loaded from Comfy-Org's ComfyUI repack.\nThe four-step distillation LoRA is akhaliq's MOSS-Image-SFT-4-steps (Apache-2.0); the\nGouache style LoRA is axiomofmind's Moss-image-gouache-lora (Apache-2.0).\nThe text encoder is Qwen3.5-9B by the Qwen team (Apache-2.0); the VAE is FLUX.2's by\nBlack Forest Labs (Apache-2.0).\n",
-  "subtitle": "Phone-photo look, text",
+  "subtitle": "Moss Image",
   "mainTag": "library",
   "default": false,
   "collapsed": true,
