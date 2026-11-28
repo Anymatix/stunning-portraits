@@ -34,6 +34,13 @@
       "type": "image"
     }
   ],
+  "anymatix/festival-evening.json": [
+    {
+      "item": "96d5f18d-f41d-41f6-a038-cd4c6f1b036f",
+      "hash": "9b33137938ca8877d5e7e065b45919f4aae03ecc319364b5f5baf50e7eba8fc3",
+      "type": "image"
+    }
+  ],
   "anymatix/first-snow.json": [
     {
       "item": "339a3edd-211b-48a8-9ff0-8aa2fb9eb3b0",
@@ -52,6 +59,13 @@
     {
       "item": "ec8c579e-68c3-4288-99b7-952b871d44d1",
       "hash": "ea985a236adbb215c510c3fe7542274c369fc1ef610dba8ba64e159de541e60f",
+      "type": "image"
+    }
+  ],
+  "anymatix/harbour-wind.json": [
+    {
+      "item": "b82a63a9-d745-454f-882a-f72c443c12b0",
+      "hash": "153c8b52d68e6ef67108643290dacf294cfdc5db65493408114d00dcec0f2965",
       "type": "image"
     }
   ],
@@ -101,6 +115,13 @@
     {
       "item": "98828b80-ad52-4e2e-a698-afb07cf0b76d",
       "hash": "2432779ba00eb5b3aaae585b58d9b9124a74b55a2cbcebe3322ad1964609d630",
+      "type": "image"
+    }
+  ],
+  "anymatix/velvet-chair.json": [
+    {
+      "item": "2ee19657-446a-491d-9e85-9cbb69a901b0",
+      "hash": "e34f6159afb8a68bc099937c7d7cae5f61002068a7c348455d9e007386c54c83",
       "type": "image"
     }
   ],

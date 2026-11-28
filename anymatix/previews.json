@@ -4,9 +4,11 @@
   "anymatix/cherry-blossom.json": "previews/cherry-blossom.png",
   "anymatix/coast-road.json": "previews/coast-road.png",
   "anymatix/dunes-at-sunset.json": "previews/dunes-at-sunset.png",
+  "anymatix/festival-evening.json": "previews/festival-evening.png",
   "anymatix/first-snow.json": "previews/first-snow.png",
   "anymatix/golden-hour.json": "previews/golden-hour.png",
   "anymatix/greenhouse.json": "previews/greenhouse.png",
+  "anymatix/harbour-wind.json": "previews/harbour-wind.png",
   "anymatix/morning-caf.json": "previews/morning-caf.png",
   "anymatix/neon-rain.json": "previews/neon-rain.png",
   "anymatix/old-library.json": "previews/old-library.png",
@@ -14,5 +16,6 @@
   "anymatix/sea-breeze.json": "previews/sea-breeze.png",
   "anymatix/silk-scarf.json": "previews/silk-scarf.png",
   "anymatix/silver-gelatin.json": "previews/silver-gelatin.png",
+  "anymatix/velvet-chair.json": "previews/velvet-chair.png",
   "anymatix/window-light.json": "previews/window-light.png"
 }
