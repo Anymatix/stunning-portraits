@@ -30,7 +30,8 @@
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 1
     },
     "9f89f257-830d-47d0-8730-518a1d2442f5": {
       "name": "Prompt",
@@ -38,11 +39,12 @@
       "description": "Describe the image to create.",
       "expression": {
         "value": {
-          "immediate": "analogstyle portrait of a young woman laughing in a vintage convertible on a sunny coastal road, a silk headscarf, shot on 35mm film, slight grain",
+          "immediate": "analogstyle portrait of a young woman laughing in a vintage convertible on a sunny coastal road, a silk headscarf, facing the camera with her head upright, shot on 35mm film, slight grain",
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 2
     },
     "3a35c2de-3768-44d1-a168-933718e1a9f6": {
       "name": "Seed",
@@ -50,11 +52,12 @@
       "description": "Controls random variation.",
       "expression": {
         "value": {
-          "immediate": "2400884891",
+          "immediate": "1477348279",
           "type": "seed"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 3
     },
     "d10dcb37-ca19-4493-83f2-07b1295f3071": {
       "name": "Steps",
@@ -66,7 +69,8 @@
           "type": "count"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 4
     },
     "c917d484-5d6e-42a6-8caa-2f5225b06ce5": {
       "name": "Model",
@@ -82,7 +86,8 @@
           "type": "url/checkpoint"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 5
     },
     "d430dcb3-fa10-4a61-bbba-6360c10dccd1": {
       "name": "Sampler",
@@ -94,7 +99,8 @@
           "type": "sampler"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 6
     },
     "2de31cf4-4bc9-4094-a2a5-bd3c021b9d83": {
       "name": "Scheduler",
@@ -106,7 +112,8 @@
           "type": "scheduler"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 7
     },
     "6c41d27d-c876-4a17-a68e-3df6cc363ece": {
       "name": "Guidance",
@@ -118,7 +125,8 @@
           "type": "cfg"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 8
     },
     "c7667c66-46b0-4dcc-b765-8625343e7b6b": {
       "name": "Batch Size",
@@ -130,7 +138,8 @@
           "type": "count"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 9
     },
     "b7b1959a-9ebb-46b5-9119-c0df2a5f2d01": {
       "name": "Guidance",
@@ -142,7 +151,8 @@
           "type": "cfg"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 10
     },
     "a4cab856-49dc-4998-bb6b-69cfb3d4ccba": {
       "name": "Negative Prompt",
@@ -154,7 +164,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 11
     },
     "49db2b4d-fc7b-464d-b15e-30f00486ff0e": {
       "name": "Download Checkpoint",
@@ -166,7 +177,8 @@
           "url": "c917d484-5d6e-42a6-8caa-2f5225b06ce5"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 12
     },
     "a29a4798-131e-4246-a2fd-2c3aac0848a2": {
       "name": "Load Checkpoint",
@@ -178,7 +190,8 @@
           "ckpt_name": "49db2b4d-fc7b-464d-b15e-30f00486ff0e"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 13
     },
     "f30f0656-7111-4060-8840-f6a9330a5cc5": {
       "name": "Trigger Words",
@@ -191,7 +204,8 @@
           "replace": "5e7b7f94-7539-4b68-bd58-10477534b5d2"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 14
     },
     "9e03dfbe-e6de-4db9-9d02-df87162b65b2": {
       "name": "Prompt with Trigger Words",
@@ -204,7 +218,8 @@
           "second": "9f89f257-830d-47d0-8730-518a1d2442f5"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 15
     },
     "9f0382fd-dd50-48b5-860a-187ff394aa1d": {
       "name": "Selected Prompt",
@@ -218,7 +233,8 @@
           "on_true": "9e03dfbe-e6de-4db9-9d02-df87162b65b2"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 16
     },
     "e2057d16-7c7d-4f9b-bb05-e2144b8597b9": {
       "name": "Encode Prompt",
@@ -231,7 +247,8 @@
           "clip": "3b4d0302-7da2-4c3a-b6ba-d2e92a3b6311"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 17
     },
     "12db0038-1f4a-41e5-b529-a6de1ae58036": {
       "name": "Apply Flux Guidance",
@@ -244,7 +261,8 @@
           "guidance": "6c41d27d-c876-4a17-a68e-3df6cc363ece"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 18
     },
     "520b424d-c0e8-4dd1-87c0-396172fc1d8d": {
       "name": "Encode Negative Prompt",
@@ -257,7 +275,8 @@
           "clip": "3b4d0302-7da2-4c3a-b6ba-d2e92a3b6311"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 19
     },
     "3c0bf237-012d-4b74-8ec0-63516d667a5e": {
       "name": "Empty Latents",
@@ -277,7 +296,8 @@
           "batch_size": "c7667c66-46b0-4dcc-b765-8625343e7b6b"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 20
     },
     "4b2742fe-574d-446f-b7fc-5bb194eb455f": {
       "name": "Sample Latents",
@@ -298,7 +318,8 @@
           "denoise": "455e7952-1295-449a-80ec-2b67d948fefe"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 21
     },
     "3f9ba4c9-ca0e-464f-ad96-494cd517d1ac": {
       "name": "Image",
@@ -315,7 +336,8 @@
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 22
     },
     "5f4119e2-ce16-4744-82b0-cd86926aaf93": {
       "name": "Use LoRA",
@@ -330,7 +352,8 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 23
     },
     "0fdd8482-b7d2-4042-bf4a-e4984df2a7a2": {
       "name": "LoRA URL",
@@ -347,7 +370,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 24
     },
     "e0337131-c608-4d21-bb42-d6cddda97055": {
       "name": "LoRA Strength",
@@ -359,7 +383,8 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 25
     },
     "5e7b7f94-7539-4b68-bd58-10477534b5d2": {
       "name": "Replace trigger words",
@@ -371,7 +396,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 26
     },
     "5640afa2-1108-4804-bb7c-dd99d7e9a301": {
       "name": "Fetch LoRA",
@@ -384,7 +410,8 @@
           "url": "0fdd8482-b7d2-4042-bf4a-e4984df2a7a2"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 27
     },
     "94b49021-a6d0-49c9-9220-c77999255396": {
       "name": "Apply LoRA",
@@ -407,7 +434,8 @@
           "strength_clip": "e0337131-c608-4d21-bb42-d6cddda97055"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 28
     },
     "dca68451-7a40-4186-ba77-0199490775e1": {
       "name": "Selected Model",
@@ -428,7 +456,8 @@
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 29
     },
     "3b4d0302-7da2-4c3a-b6ba-d2e92a3b6311": {
       "name": "Selected Text Encoder",
@@ -449,7 +478,8 @@
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 30
     },
     "455e7952-1295-449a-80ec-2b67d948fefe": {
       "name": "Denoise",
@@ -462,7 +492,8 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 31
     },
     "fb854b24-b370-4370-84bd-2f9c76c0582c": {
       "name": "Image",
@@ -476,7 +507,8 @@
           "image": "3f9ba4c9-ca0e-464f-ad96-494cd517d1ac"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 32
     }
   },
   "name": "Coast road",
@@ -490,7 +522,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795900044652,
+  "mtime": 1795948855429,
   "external": true,
   "sortMtime": 1795900033505
 }

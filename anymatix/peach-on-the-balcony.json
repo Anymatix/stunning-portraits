@@ -1,17 +1,18 @@
 {
   "elements": {
-    "c256ffa7-35f0-43ea-89cf-42061a966031": {
+    "fc3c1205-c36f-4d5e-9da8-a87219be247d": {
       "name": "Prompt",
       "label": "basic",
       "expression": {
         "value": {
-          "immediate": "A candid phone portrait of a young woman at a summer street festival at dusk, paper lanterns glowing behind her, a light linen dress, turning to smile at the camera.",
+          "immediate": "A candid snapshot of a young woman in a cropped white tank top and denim shorts eating a peach on a sunny balcony, freckled shoulders, natural light, no text.",
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 1
     },
-    "8b951ca3-e767-41a5-b9af-36f0a954372a": {
+    "7661f6dc-14dd-40d0-99b1-f9c6880ed046": {
       "name": "Negative Prompt",
       "label": "config",
       "expression": {
@@ -20,9 +21,10 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 2
     },
-    "7cc2047e-d53a-4319-bdbe-af884ddbe9a0": {
+    "c6bf1a33-4fb1-4e92-9c0c-91de4ce0196b": {
       "name": "Seed",
       "label": "config",
       "expression": {
@@ -31,9 +33,10 @@
           "type": "seed"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 3
     },
-    "9a620d86-7a11-4beb-b879-4e37674a4f97": {
+    "dbc3b2f2-2920-4e31-aaf7-07ae60ed11e7": {
       "name": "Fast",
       "label": "config",
       "description": "Four steps with the distilled LoRA; off runs the full fifty.",
@@ -46,9 +49,10 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 4
     },
-    "a64f138e-da1c-40d5-99f1-ae65b2743e7d": {
+    "2411d248-7a83-4ff6-8551-a8d83662f62e": {
       "name": "Resolution",
       "label": "config",
       "tags": [
@@ -77,9 +81,10 @@
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 5
     },
-    "1625c386-a41d-47e3-b26c-a2bbf732810a": {
+    "c94c0fc0-fd97-4bd2-b047-7a668e23f929": {
       "name": "Use LoRA",
       "label": "config",
       "tags": [
@@ -91,9 +96,10 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 6
     },
-    "dccc4e38-694a-4242-a67d-b418ab3c7854": {
+    "8f405195-ebbf-4737-8600-c20634e5e074": {
       "name": "LoRA URL",
       "label": "basic",
       "tags": [
@@ -108,9 +114,10 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 7
     },
-    "fca5aeb0-9e71-4e5d-9f1a-de91fd8ec362": {
+    "39e18fa4-2a66-4be2-8151-c4c22bc6d6f0": {
       "name": "LoRA Strength",
       "label": "config",
       "expression": {
@@ -119,9 +126,10 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 8
     },
-    "6cda22e5-549c-4545-b215-4447f178e59a": {
+    "7ed4271a-86ec-48e7-a0db-28b370a2f729": {
       "name": "Replace trigger words",
       "label": "config",
       "description": "Leave empty to use the model's own trigger words.",
@@ -131,9 +139,10 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 9
     },
-    "def9a533-fdc1-482b-bf93-c5cfadd6e438": {
+    "90efe72e-988a-4873-bc0b-8551babd43a9": {
       "name": "Model",
       "label": "hidden",
       "tags": [
@@ -147,9 +156,10 @@
           "type": "url/diffusion_model"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 10
     },
-    "a94484f1-eb1c-4c3c-973e-c121ae380aa2": {
+    "390dc024-98e8-44ad-b8b8-2576d337b070": {
       "name": "Fast LoRA",
       "label": "hidden",
       "tags": [
@@ -163,9 +173,10 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 11
     },
-    "80c9a378-b04d-457d-886f-9243f6ff88e1": {
+    "bc55d1a4-0bbd-4945-8675-fec4525f0da4": {
       "name": "Text Encoder",
       "label": "hidden",
       "tags": [
@@ -179,9 +190,10 @@
           "type": "url/text_encoders"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 12
     },
-    "a10391a0-bbcd-477e-ae93-7951360bda71": {
+    "8402897b-8a5a-4df7-907a-d61ceb43c8b3": {
       "name": "VAE",
       "label": "hidden",
       "tags": [
@@ -195,9 +207,10 @@
           "type": "url/vae"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 13
     },
-    "96d5f18d-f41d-41f6-a038-cd4c6f1b036f": {
+    "5eda4270-0f47-4c06-956b-78b59ff0d51e": {
       "name": "Image",
       "tags": [
         "view:output"
@@ -205,32 +218,33 @@
       "expression": {
         "method": "#library/engines/moss-image@1",
         "args": {
-          "prompt": "c256ffa7-35f0-43ea-89cf-42061a966031",
-          "negative-prompt": "8b951ca3-e767-41a5-b9af-36f0a954372a",
-          "seed": "7cc2047e-d53a-4319-bdbe-af884ddbe9a0",
-          "fast": "9a620d86-7a11-4beb-b879-4e37674a4f97",
+          "prompt": "fc3c1205-c36f-4d5e-9da8-a87219be247d",
+          "negative-prompt": "7661f6dc-14dd-40d0-99b1-f9c6880ed046",
+          "seed": "c6bf1a33-4fb1-4e92-9c0c-91de4ce0196b",
+          "fast": "dbc3b2f2-2920-4e31-aaf7-07ae60ed11e7",
           "width": {
-            "id": "a64f138e-da1c-40d5-99f1-ae65b2743e7d",
+            "id": "2411d248-7a83-4ff6-8551-a8d83662f62e",
             "slot": "width"
           },
           "height": {
-            "id": "a64f138e-da1c-40d5-99f1-ae65b2743e7d",
+            "id": "2411d248-7a83-4ff6-8551-a8d83662f62e",
             "slot": "height"
           },
-          "use-lora": "1625c386-a41d-47e3-b26c-a2bbf732810a",
-          "lora-url": "dccc4e38-694a-4242-a67d-b418ab3c7854",
-          "lora-strength": "fca5aeb0-9e71-4e5d-9f1a-de91fd8ec362",
-          "replace-trigger-words": "6cda22e5-549c-4545-b215-4447f178e59a",
-          "model": "def9a533-fdc1-482b-bf93-c5cfadd6e438",
-          "fast-lora": "a94484f1-eb1c-4c3c-973e-c121ae380aa2",
-          "text-encoder": "80c9a378-b04d-457d-886f-9243f6ff88e1",
-          "vae": "a10391a0-bbcd-477e-ae93-7951360bda71"
+          "use-lora": "c94c0fc0-fd97-4bd2-b047-7a668e23f929",
+          "lora-url": "8f405195-ebbf-4737-8600-c20634e5e074",
+          "lora-strength": "39e18fa4-2a66-4be2-8151-c4c22bc6d6f0",
+          "replace-trigger-words": "7ed4271a-86ec-48e7-a0db-28b370a2f729",
+          "model": "90efe72e-988a-4873-bc0b-8551babd43a9",
+          "fast-lora": "390dc024-98e8-44ad-b8b8-2576d337b070",
+          "text-encoder": "bc55d1a4-0bbd-4945-8675-fec4525f0da4",
+          "vae": "8402897b-8a5a-4df7-907a-d61ceb43c8b3"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 14
     }
   },
-  "name": "Festival evening",
+  "name": "Peach on the balcony",
   "tags": [
     "base:moss-image",
     "is:simple"
@@ -240,7 +254,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795853943899,
+  "mtime": 1795948901982,
   "external": true,
-  "sortMtime": 1795853927325
+  "sortMtime": 1795948876654
 }

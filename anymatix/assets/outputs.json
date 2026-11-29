@@ -23,7 +23,7 @@
   "anymatix/coast-road.json": [
     {
       "item": "fb854b24-b370-4370-84bd-2f9c76c0582c",
-      "hash": "bbc9ca922bfb002c977b1fa1b1d23c62fa59f7db37208cf655ab13fd590700b9",
+      "hash": "e88bbf2885d07e95dfd31618a981d68f5a5e68486d82b43ac2ed221d3a28c6af",
       "type": "image"
     }
   ],
@@ -69,6 +69,13 @@
       "type": "image"
     }
   ],
+  "anymatix/lido-1970s.json": [
+    {
+      "item": "9eac7195-db77-424e-a063-ec5779ce0bcf",
+      "hash": "cd317f9b0e81fd0672a9ec34a39b05a72704873d74263e5568fee2a1bfe1a7aa",
+      "type": "image"
+    }
+  ],
   "anymatix/morning-caf.json": [
     {
       "item": "d80cf5ee-392a-4ef0-8dc3-50f554a176fb",
@@ -93,7 +100,42 @@
   "anymatix/palace-terrace.json": [
     {
       "item": "709e1be5-8ed6-4dbd-af8b-2be67b9007df",
-      "hash": "5ba703c73f1c98d83afbcae05e3560f98c79a9b9a7543ed7479dbdb2d8c35359",
+      "hash": "82e5617391807529ef4bbcfa066770943b74defb4589b8d42492929f48735747",
+      "type": "image"
+    }
+  ],
+  "anymatix/peach-on-the-balcony.json": [
+    {
+      "item": "5eda4270-0f47-4c06-956b-78b59ff0d51e",
+      "hash": "0eea3f72c9163813cbf7ea1becb4577f6ed0fbf515986c12fa9927ed528dd1b4",
+      "type": "image"
+    }
+  ],
+  "anymatix/poolside-laugh.json": [
+    {
+      "item": "0da8dde2-3fb9-4b99-819e-4356db1d1d76",
+      "hash": "ede927a8dda1343329eee23846f272872e62269ca4db417e8f6aed2cf2b79184",
+      "type": "image"
+    }
+  ],
+  "anymatix/positano-terrace.json": [
+    {
+      "item": "a7c4eaf9-63b6-4083-9969-89bf5613d192",
+      "hash": "f1a642a97131f3e10828ffb67f9153f20aac7640a9e394f6eaf04ee303d4ae1f",
+      "type": "image"
+    }
+  ],
+  "anymatix/rooftop-silk.json": [
+    {
+      "item": "b0c3aac6-a67e-4afb-9aa7-fa1ffc2467ec",
+      "hash": "11af0d5ab43885470dc28c5d44e378177c1f11ca208c2706d55f8cf55cfdd66f",
+      "type": "image"
+    }
+  ],
+  "anymatix/sailboat-sunset.json": [
+    {
+      "item": "2fa3d2f1-2e28-42f8-8f7e-22d6052949cb",
+      "hash": "e1102109affa105c229c3cca91202cf6b0c7d312c42637659ca27af9c40a5bea",
       "type": "image"
     }
   ],
@@ -115,6 +157,20 @@
     {
       "item": "98828b80-ad52-4e2e-a698-afb07cf0b76d",
       "hash": "2432779ba00eb5b3aaae585b58d9b9124a74b55a2cbcebe3322ad1964609d630",
+      "type": "image"
+    }
+  ],
+  "anymatix/sundress-dance.json": [
+    {
+      "item": "c64afcf5-fb21-4108-b7b1-e6183d861226",
+      "hash": "60ef2606a447898723adc2d85e6fae9eb1e584cbfc8d31986870963faf782f88",
+      "type": "image"
+    }
+  ],
+  "anymatix/turquoise-shallows.json": [
+    {
+      "item": "daea820d-07c1-406f-b476-3d81a5697fce",
+      "hash": "4fcfb2aaaa562e38f925cdac258caf6961a324563c9f858df9da642c4902b5e2",
       "type": "image"
     }
   ],

@@ -1,0 +1,528 @@
+{
+  "elements": {
+    "02b3c3fb-bf1a-41e1-b014-596b090eba5b": {
+      "name": "Resolution",
+      "label": "config",
+      "description": "Choose output size preset.",
+      "tags": [
+        "view:toolbar"
+      ],
+      "expression": {
+        "method": "Resolution2D",
+        "args": {
+          "preset": {
+            "value": {
+              "immediate": "manual",
+              "type": "start_resolution_preset"
+            }
+          },
+          "width": {
+            "value": {
+              "immediate": "832",
+              "type": "resolution"
+            }
+          },
+          "height": {
+            "value": {
+              "immediate": "1216",
+              "type": "resolution"
+            }
+          }
+        }
+      },
+      "folded": true,
+      "sortMtime": 1
+    },
+    "7054898a-4b7e-416d-8ea5-f2178e423873": {
+      "name": "Prompt",
+      "label": "basic",
+      "description": "Describe the image to create.",
+      "expression": {
+        "value": {
+          "immediate": "analogstyle portrait of a young woman in a vintage red swimsuit at a 1970s lido, wet hair, squinting in the sun, shot on 35mm film, slight grain",
+          "type": "text"
+        }
+      },
+      "folded": true,
+      "sortMtime": 2
+    },
+    "91895e49-e830-4374-ada0-9f057c479487": {
+      "name": "Seed",
+      "label": "config",
+      "description": "Controls random variation.",
+      "expression": {
+        "value": {
+          "immediate": "2400884891",
+          "type": "seed"
+        }
+      },
+      "folded": true,
+      "sortMtime": 3
+    },
+    "57d3372f-c4fc-47ef-b725-585d7a54d352": {
+      "name": "Steps",
+      "label": "config",
+      "description": "Number of sampling steps.",
+      "expression": {
+        "value": {
+          "immediate": "4",
+          "type": "count"
+        }
+      },
+      "folded": true,
+      "sortMtime": 4
+    },
+    "5961ca95-6d13-4b40-864f-367e7d7a3728": {
+      "name": "Model",
+      "label": "config",
+      "description": "The model this card runs on.",
+      "tags": [
+        "base:flux",
+        "kind:checkpoint"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/marduk191/Flux.1_collection/resolve/d9766db2a5777354d47fd0b78b263d76e7290bee/flux.1_schnell_8x8_e4m3fn-marduk191.safetensors",
+          "type": "url/checkpoint"
+        }
+      },
+      "folded": true,
+      "sortMtime": 5
+    },
+    "a5bc1a69-84fe-4648-a4f2-c366c0cea3c4": {
+      "name": "Sampler",
+      "label": "advanced",
+      "description": "Sampling algorithm.",
+      "expression": {
+        "value": {
+          "immediate": "euler",
+          "type": "sampler"
+        }
+      },
+      "folded": true,
+      "sortMtime": 6
+    },
+    "d6fd3878-872b-4a8e-a3c3-4522581c2537": {
+      "name": "Scheduler",
+      "label": "advanced",
+      "description": "Sampling schedule.",
+      "expression": {
+        "value": {
+          "immediate": "normal",
+          "type": "scheduler"
+        }
+      },
+      "folded": true,
+      "sortMtime": 7
+    },
+    "ce5b0f0a-e024-4738-a307-1a78a62e18f4": {
+      "name": "Guidance",
+      "label": "advanced",
+      "description": "Flux prompt guidance strength.",
+      "expression": {
+        "value": {
+          "immediate": "3.5",
+          "type": "cfg"
+        }
+      },
+      "folded": true,
+      "sortMtime": 8
+    },
+    "afa613d5-5309-477b-b4b5-938536bf37e6": {
+      "name": "Batch Size",
+      "label": "hidden",
+      "description": "Deprecated and hidden. Several images per run share one address, so the card can only show one of them and you cannot choose which. Run again instead — each run gives a new seed.",
+      "expression": {
+        "value": {
+          "immediate": "1",
+          "type": "count"
+        }
+      },
+      "folded": true,
+      "sortMtime": 9
+    },
+    "ddb20b54-7c5e-4212-a589-9214f883b028": {
+      "name": "Guidance",
+      "label": "advanced",
+      "description": "Sampler guidance strength.",
+      "expression": {
+        "value": {
+          "immediate": "1",
+          "type": "cfg"
+        }
+      },
+      "folded": true,
+      "sortMtime": 10
+    },
+    "a2ea1764-2d6e-4eda-a00a-90f3b40f1756": {
+      "name": "Negative Prompt",
+      "label": "hidden",
+      "description": "Unused: Flux 1.S samples at guidance 1.",
+      "expression": {
+        "value": {
+          "immediate": "",
+          "type": "text"
+        }
+      },
+      "folded": true,
+      "sortMtime": 11
+    },
+    "770d012b-fbc5-4d57-b408-8e7bc97b3e88": {
+      "name": "Download Checkpoint",
+      "label": "advanced",
+      "description": "Download the checkpoint.",
+      "expression": {
+        "method": "AnymatixFetcher",
+        "args": {
+          "url": "5961ca95-6d13-4b40-864f-367e7d7a3728"
+        }
+      },
+      "folded": true,
+      "sortMtime": 12
+    },
+    "9ad88c25-1cc5-41e8-a499-333a30317c8c": {
+      "name": "Load Checkpoint",
+      "label": "advanced",
+      "description": "Load the checkpoint.",
+      "expression": {
+        "method": "AnymatixCheckpointLoader",
+        "args": {
+          "ckpt_name": "770d012b-fbc5-4d57-b408-8e7bc97b3e88"
+        }
+      },
+      "folded": true,
+      "sortMtime": 13
+    },
+    "db107574-32a0-48e8-abc7-19b89a29250c": {
+      "name": "Trigger Words",
+      "label": "advanced",
+      "description": "The words the LoRA adds to the prompt: Replace trigger words when it holds any, else the model's own.",
+      "expression": {
+        "method": "LoraTriggerWords",
+        "args": {
+          "lora": "31649a0c-d3f5-4f15-95a3-43e43d333492",
+          "replace": "7fa5e17c-d240-4fd2-b548-b3c201d9ea73"
+        }
+      },
+      "folded": true,
+      "sortMtime": 14
+    },
+    "14935524-342d-483b-abc0-53f47aff36f0": {
+      "name": "Prompt with Trigger Words",
+      "label": "advanced",
+      "description": "The trigger words, then the prompt. The prompt itself is never rewritten.",
+      "expression": {
+        "method": "TextJoin",
+        "args": {
+          "first": "db107574-32a0-48e8-abc7-19b89a29250c",
+          "second": "7054898a-4b7e-416d-8ea5-f2178e423873"
+        }
+      },
+      "folded": true,
+      "sortMtime": 15
+    },
+    "679759ef-257a-434e-8a62-060328128102": {
+      "name": "Selected Prompt",
+      "label": "advanced",
+      "description": "The prompt, with the LoRA's trigger words or not.",
+      "expression": {
+        "method": "Selector",
+        "args": {
+          "switch": "5f67d975-01fb-45d2-ad39-f1e9f65b5efa",
+          "on_false": "7054898a-4b7e-416d-8ea5-f2178e423873",
+          "on_true": "14935524-342d-483b-abc0-53f47aff36f0"
+        }
+      },
+      "folded": true,
+      "sortMtime": 16
+    },
+    "2454a091-4950-4eb5-8977-313b8ca9a10e": {
+      "name": "Encode Prompt",
+      "label": "advanced",
+      "description": "Encode the prompt for sampling.",
+      "expression": {
+        "method": "CLIPTextEncode",
+        "args": {
+          "text": "679759ef-257a-434e-8a62-060328128102",
+          "clip": "33f040ba-15af-49f2-b84f-f72199045a3a"
+        }
+      },
+      "folded": true,
+      "sortMtime": 17
+    },
+    "76c8bc4b-4f91-48e7-a7fb-e2c9beb09bbe": {
+      "name": "Apply Flux Guidance",
+      "label": "advanced",
+      "description": "Apply Flux guidance to the prompt.",
+      "expression": {
+        "method": "FluxGuidance",
+        "args": {
+          "conditioning": "2454a091-4950-4eb5-8977-313b8ca9a10e",
+          "guidance": "ce5b0f0a-e024-4738-a307-1a78a62e18f4"
+        }
+      },
+      "folded": true,
+      "sortMtime": 18
+    },
+    "26484780-612d-42d1-97dd-e8a87b844949": {
+      "name": "Encode Negative Prompt",
+      "label": "advanced",
+      "description": "Encode the negative prompt.",
+      "expression": {
+        "method": "CLIPTextEncode",
+        "args": {
+          "text": "a2ea1764-2d6e-4eda-a00a-90f3b40f1756",
+          "clip": "33f040ba-15af-49f2-b84f-f72199045a3a"
+        }
+      },
+      "folded": true,
+      "sortMtime": 19
+    },
+    "d8197a89-ef2e-4508-aee3-8e508ed97871": {
+      "name": "Empty Latents",
+      "label": "advanced",
+      "description": "Create the starting latent image.",
+      "expression": {
+        "method": "EmptySD3LatentImage",
+        "args": {
+          "width": {
+            "id": "02b3c3fb-bf1a-41e1-b014-596b090eba5b",
+            "slot": "width"
+          },
+          "height": {
+            "id": "02b3c3fb-bf1a-41e1-b014-596b090eba5b",
+            "slot": "height"
+          },
+          "batch_size": "afa613d5-5309-477b-b4b5-938536bf37e6"
+        }
+      },
+      "folded": true,
+      "sortMtime": 20
+    },
+    "6c32ee74-f368-419c-9911-b15c252f0fbe": {
+      "name": "Sample Latents",
+      "label": "advanced",
+      "description": "Generate the image latents.",
+      "expression": {
+        "method": "KSampler",
+        "args": {
+          "positive": "2454a091-4950-4eb5-8977-313b8ca9a10e",
+          "negative": "26484780-612d-42d1-97dd-e8a87b844949",
+          "seed": "91895e49-e830-4374-ada0-9f057c479487",
+          "model": "35e7c709-d63b-4ac4-ac3f-44f6cc3a52cd",
+          "latent_image": "d8197a89-ef2e-4508-aee3-8e508ed97871",
+          "steps": "57d3372f-c4fc-47ef-b725-585d7a54d352",
+          "cfg": "ddb20b54-7c5e-4212-a589-9214f883b028",
+          "sampler_name": "a5bc1a69-84fe-4648-a4f2-c366c0cea3c4",
+          "scheduler": "d6fd3878-872b-4a8e-a3c3-4522581c2537",
+          "denoise": "45c3bb76-4b31-4c2d-b865-586fe27b6762"
+        }
+      },
+      "folded": true,
+      "sortMtime": 21
+    },
+    "b34e7a23-3951-4506-9a8e-915ba5467d36": {
+      "name": "Image",
+      "label": "basic",
+      "description": "Generated image.",
+      "tags": [],
+      "expression": {
+        "method": "VAEDecode",
+        "args": {
+          "samples": "6c32ee74-f368-419c-9911-b15c252f0fbe",
+          "vae": {
+            "id": "9ad88c25-1cc5-41e8-a499-333a30317c8c",
+            "slot": "vae"
+          }
+        }
+      },
+      "folded": true,
+      "sortMtime": 22
+    },
+    "5f67d975-01fb-45d2-ad39-f1e9f65b5efa": {
+      "name": "Use LoRA",
+      "label": "config",
+      "description": "Apply a LoRA on top of the base model.",
+      "tags": [
+        "view:toolbar"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "true",
+          "type": "boolean"
+        }
+      },
+      "folded": true,
+      "sortMtime": 23
+    },
+    "31649a0c-d3f5-4f15-95a3-43e43d333492": {
+      "name": "LoRA URL",
+      "label": "basic",
+      "description": "LoRA download URL.",
+      "tags": [
+        "kind:lora",
+        "base:flux",
+        "view:toolbar"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://civitai.com/api/download/models/1119384?type=Model&format=SafeTensor",
+          "type": "url/lora"
+        }
+      },
+      "folded": true,
+      "sortMtime": 24
+    },
+    "997d6610-b57c-4abf-bdca-d7a52225c266": {
+      "name": "LoRA Strength",
+      "label": "config",
+      "description": "How strongly the LoRA is applied.",
+      "expression": {
+        "value": {
+          "immediate": "1",
+          "type": "strength"
+        }
+      },
+      "folded": true,
+      "sortMtime": 25
+    },
+    "7fa5e17c-d240-4fd2-b548-b3c201d9ea73": {
+      "name": "Replace trigger words",
+      "label": "config",
+      "description": "Leave empty to use the model's own trigger words.",
+      "expression": {
+        "value": {
+          "immediate": "",
+          "type": "text"
+        }
+      },
+      "folded": true,
+      "sortMtime": 26
+    },
+    "a5469ac8-c748-4028-9b8e-0516be69008d": {
+      "name": "Fetch LoRA",
+      "label": "advanced",
+      "description": "Download the LoRA.",
+      "tags": [],
+      "expression": {
+        "method": "AnymatixFetcher",
+        "args": {
+          "url": "31649a0c-d3f5-4f15-95a3-43e43d333492"
+        }
+      },
+      "folded": true,
+      "sortMtime": 27
+    },
+    "7cde55fc-d551-43bc-aee3-df66a0c6971c": {
+      "name": "Apply LoRA",
+      "label": "advanced",
+      "description": "Apply the LoRA to the model and text encoder.",
+      "tags": [],
+      "expression": {
+        "method": "AnymatixLoraLoader",
+        "args": {
+          "model": {
+            "id": "9ad88c25-1cc5-41e8-a499-333a30317c8c",
+            "slot": "model"
+          },
+          "clip": {
+            "id": "9ad88c25-1cc5-41e8-a499-333a30317c8c",
+            "slot": "clip"
+          },
+          "lora_name": "a5469ac8-c748-4028-9b8e-0516be69008d",
+          "strength_model": "997d6610-b57c-4abf-bdca-d7a52225c266",
+          "strength_clip": "997d6610-b57c-4abf-bdca-d7a52225c266"
+        }
+      },
+      "folded": true,
+      "sortMtime": 28
+    },
+    "35e7c709-d63b-4ac4-ac3f-44f6cc3a52cd": {
+      "name": "Selected Model",
+      "label": "advanced",
+      "description": "The model, with the LoRA applied or not.",
+      "tags": [],
+      "expression": {
+        "method": "Selector",
+        "args": {
+          "switch": "5f67d975-01fb-45d2-ad39-f1e9f65b5efa",
+          "on_false": {
+            "id": "9ad88c25-1cc5-41e8-a499-333a30317c8c",
+            "slot": "model"
+          },
+          "on_true": {
+            "id": "7cde55fc-d551-43bc-aee3-df66a0c6971c",
+            "slot": "model"
+          }
+        }
+      },
+      "folded": true,
+      "sortMtime": 29
+    },
+    "33f040ba-15af-49f2-b84f-f72199045a3a": {
+      "name": "Selected Text Encoder",
+      "label": "advanced",
+      "description": "The text encoder, with the LoRA applied or not.",
+      "tags": [],
+      "expression": {
+        "method": "Selector",
+        "args": {
+          "switch": "5f67d975-01fb-45d2-ad39-f1e9f65b5efa",
+          "on_false": {
+            "id": "9ad88c25-1cc5-41e8-a499-333a30317c8c",
+            "slot": "clip"
+          },
+          "on_true": {
+            "id": "7cde55fc-d551-43bc-aee3-df66a0c6971c",
+            "slot": "clip"
+          }
+        }
+      },
+      "folded": true,
+      "sortMtime": 30
+    },
+    "45c3bb76-4b31-4c2d-b865-586fe27b6762": {
+      "name": "Denoise",
+      "label": "advanced",
+      "description": "How strongly to redraw the latent.",
+      "tags": [],
+      "expression": {
+        "value": {
+          "immediate": "1",
+          "type": "strength"
+        }
+      },
+      "folded": true,
+      "sortMtime": 31
+    },
+    "9eac7195-db77-424e-a063-ec5779ce0bcf": {
+      "name": "Image",
+      "description": "Generated image.",
+      "tags": [
+        "view:output"
+      ],
+      "expression": {
+        "method": "ViewImage",
+        "args": {
+          "image": "b34e7a23-3951-4506-9a8e-915ba5467d36"
+        }
+      },
+      "folded": true,
+      "sortMtime": 32
+    }
+  },
+  "name": "Lido, 1970s",
+  "tags": [
+    "speed:4",
+    "quality:3",
+    "is:simple"
+  ],
+  "guide": "# Flux 1.S\n\nA classic: very accurate to what you wrote, without being literal. Reach for it when you know what you want and can say it precisely.\n\n**Why this one** — four steps is the lowest step count of any create card, and it is accurate without being literal: it follows what you wrote\nclosely and still reads it the way you meant it.\n\n**Why not** — it shares the lowest quality rating of the create set with SD\n1.5, and on a loose prompt it adds little of its own — where z-image or\nKrea 2 would fill the gaps plausibly, this leaves them plain. It is\ndistilled, so there is no working negative prompt and no CFG to raise. It is\nnot the card for in-image text (**Qwen Image 2.1**) or for anime (**NetaYume\nLumina**).\n\n## How to prompt it\n\nNatural sentences, present tense, concrete nouns. Flux does not respond to\ntag soup or to weighting syntax like `(word:1.3)` — those are SD 1.5\nconventions and here they are just characters in the prompt.\n\nWhat Flux does respond to is physical description:\n\n- material, not adjective — \"brushed brass\", not \"beautiful\"\n- light with a direction — \"low sun from the left\", not \"good lighting\"\n- a lens — \"35mm\", \"macro\", \"wide angle\" all land\n\n## There is no negative prompt\n\nFlux 1.S samples at guidance 1, where a negative prompt cannot act. The\ncontrol is hidden for that reason. To remove something, describe the scene\nwithout it rather than listing it as unwanted.\n\n## What to turn first\n\n- **Steps** — 4. This model is distilled for it; more steps do not help.\n- **Guidance** — 3.5 on the Flux guidance embedding, which is not the same\n  dial as CFG. Between 2.5 and 4 is the useful range.\n- **Use LoRA** — an analog-film LoRA, off by default. Flux takes LoRAs\n  gracefully; strength 0.8–1.0 is normal.\n- **Replace trigger words** — empty by default: the LoRA's own trigger\n  words then go in front of the prompt by themselves. Type your own to replace\n  them; the prompt itself is never rewritten.\n\n## Credits\n\nFLUX.1 [schnell] by Black Forest Labs (Apache-2.0), loaded from marduk191's FP8 repack.\n",
+  "subtitle": "Flux 1.S · Analog Photo",
+  "mainTag": "library",
+  "default": false,
+  "collapsed": true,
+  "mtime": 1795948936365,
+  "external": true,
+  "sortMtime": 1795948910012
+}
