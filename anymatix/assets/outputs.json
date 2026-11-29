@@ -34,27 +34,6 @@
       "type": "image"
     }
   ],
-  "anymatix/festival-evening.json": [
-    {
-      "item": "96d5f18d-f41d-41f6-a038-cd4c6f1b036f",
-      "hash": "9b33137938ca8877d5e7e065b45919f4aae03ecc319364b5f5baf50e7eba8fc3",
-      "type": "image"
-    }
-  ],
-  "anymatix/first-snow.json": [
-    {
-      "item": "3a00db06-d137-4d96-99b6-74eb3d682028",
-      "hash": "b65c4c86d4375a5f393c1b8710a859ee9a18537591babd1679e9331182a4bd35",
-      "type": "image"
-    }
-  ],
-  "anymatix/golden-hour.json": [
-    {
-      "item": "2bad60ed-894a-491a-a8ae-ea659d83a3b7",
-      "hash": "5c4ab397c71cb9b271f85c791c959ca097b3a362c6959b2d054d22662619b92d",
-      "type": "image"
-    }
-  ],
   "anymatix/greenhouse.json": [
     {
       "item": "ec8c579e-68c3-4288-99b7-952b871d44d1",
