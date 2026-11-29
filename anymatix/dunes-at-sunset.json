@@ -30,7 +30,8 @@
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 1
     },
     "cbe0563b-9067-4352-8e75-a684a000826f": {
       "name": "CLIP URL",
@@ -46,7 +47,8 @@
           "type": "url/text_encoders"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 2
     },
     "f4ede4e6-64df-4495-a60b-4c01826de6e6": {
       "name": "Fetch CLIP",
@@ -58,7 +60,8 @@
           "url": "cbe0563b-9067-4352-8e75-a684a000826f"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 3
     },
     "6ac708a5-ce4e-4d19-b544-42a4812a7e44": {
       "name": "Load CLIP",
@@ -70,7 +73,8 @@
           "clip_name": "f4ede4e6-64df-4495-a60b-4c01826de6e6"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 4
     },
     "85eed534-e7b8-4bf8-bfba-20700dbab3d9": {
       "name": "VAE URL",
@@ -86,7 +90,8 @@
           "type": "url/vae"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 5
     },
     "f7b50584-9771-46b5-b41d-65ceb881804d": {
       "name": "Fetch VAE",
@@ -98,7 +103,8 @@
           "url": "85eed534-e7b8-4bf8-bfba-20700dbab3d9"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 6
     },
     "eb96a184-0ece-4367-92e9-87cd28551aed": {
       "name": "Load VAE",
@@ -110,7 +116,8 @@
           "vae_name": "f7b50584-9771-46b5-b41d-65ceb881804d"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 7
     },
     "7de7272d-1d10-4b09-a679-3f8fc38a9ca6": {
       "name": "Prompt",
@@ -118,11 +125,12 @@
       "description": "Describe the image to create.",
       "expression": {
         "value": {
-          "immediate": "A young woman with olive skin and dark wavy hair in a terracotta dress standing in the dunes at sunset, warm light and long shadows, the wind lifting the fabric, 85mm portrait wide open, desert tones.",
+          "immediate": "A woman with olive skin and dark wavy hair in a terracotta dress standing in the dunes at sunset, warm light and long shadows, the wind lifting the fabric, 85mm portrait wide open, desert tones.",
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 8
     },
     "82f3cf56-c1e1-43d8-8d8a-048d2b045050": {
       "name": "Trigger Words",
@@ -135,7 +143,8 @@
           "replace": "da5daa66-9e37-46ce-af20-453f96108989"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 9
     },
     "ef0ca782-b866-463c-b304-13d7c595b01e": {
       "name": "Prompt with Trigger Words",
@@ -148,7 +157,8 @@
           "second": "7de7272d-1d10-4b09-a679-3f8fc38a9ca6"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 10
     },
     "a505ed44-bd54-422b-9f6f-83af5b62d24c": {
       "name": "Selected Prompt",
@@ -162,7 +172,8 @@
           "on_true": "ef0ca782-b866-463c-b304-13d7c595b01e"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 11
     },
     "c77bce7b-6051-468b-ae86-5dc2772d8395": {
       "name": "Encode Prompt",
@@ -175,7 +186,8 @@
           "clip": "6ac708a5-ce4e-4d19-b544-42a4812a7e44"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 12
     },
     "31b42a46-a4a0-4971-b241-60845ab9407b": {
       "name": "Conditioning Zero Out",
@@ -187,7 +199,8 @@
           "conditioning": "c77bce7b-6051-468b-ae86-5dc2772d8395"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 13
     },
     "4083dedb-5101-4054-929b-e6afa6a5b636": {
       "name": "Model",
@@ -204,7 +217,8 @@
           "type": "url/diffusion_model"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 14
     },
     "a51342dc-852c-4f54-91e1-135757633c42": {
       "name": "Fetch Model",
@@ -216,7 +230,8 @@
           "url": "4083dedb-5101-4054-929b-e6afa6a5b636"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 15
     },
     "b1b28a88-5872-49c0-b404-ac73fbe5f816": {
       "name": "Load Model",
@@ -228,7 +243,8 @@
           "unet_name": "a51342dc-852c-4f54-91e1-135757633c42"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 16
     },
     "1d346830-dde6-42b9-affa-f2481522df38": {
       "name": "Batch Size",
@@ -240,7 +256,8 @@
           "type": "count"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 17
     },
     "dfb5c662-bfcf-4557-8c1d-3b8c19912a6d": {
       "name": "Empty SD3 Latent Image",
@@ -260,7 +277,8 @@
           "batch_size": "1d346830-dde6-42b9-affa-f2481522df38"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 18
     },
     "cd45cf8e-0b6c-42db-b3c7-27434f9e699e": {
       "name": "Shift",
@@ -272,7 +290,8 @@
           "type": "number"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 19
     },
     "73b3915f-a864-4a76-bfdf-c51e789f78e3": {
       "name": "Apply Model Sampling",
@@ -285,7 +304,8 @@
           "shift": "cd45cf8e-0b6c-42db-b3c7-27434f9e699e"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 20
     },
     "4d338a29-8cc1-410a-a375-ad7533fdb906": {
       "name": "Seed",
@@ -297,7 +317,8 @@
           "type": "seed"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 21
     },
     "71499d83-46ee-4ecc-8170-82267afe0442": {
       "name": "Steps",
@@ -309,7 +330,8 @@
           "type": "count"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 22
     },
     "eca3a3c1-1949-469c-a472-bc6c1006df9e": {
       "name": "Guidance",
@@ -321,7 +343,8 @@
           "type": "cfg"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 23
     },
     "6062c2c0-b4b4-454d-80a7-3329b0afce9c": {
       "name": "Sampler",
@@ -333,7 +356,8 @@
           "type": "sampler"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 24
     },
     "bdcb4bb8-c2a3-48e9-aa02-65d50f911baa": {
       "name": "Scheduler",
@@ -345,7 +369,8 @@
           "type": "scheduler"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 25
     },
     "7b89c204-a886-494e-9f5a-7ab59ca84142": {
       "name": "Sample Latents",
@@ -366,7 +391,8 @@
           "denoise": "aad5fe0a-b716-44ce-bc4c-2a1f80f648c2"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 26
     },
     "fd722607-855d-42ca-94d3-56d69b3346f7": {
       "name": "Image",
@@ -380,7 +406,8 @@
           "vae": "eb96a184-0ece-4367-92e9-87cd28551aed"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 27
     },
     "7e117c06-d6cd-415b-a451-02147c1974d4": {
       "name": "Use LoRA",
@@ -395,7 +422,8 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 28
     },
     "11a42a81-d5f5-4c8a-8e6d-68b9b22af998": {
       "name": "LoRA URL",
@@ -412,7 +440,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 29
     },
     "dee182b7-5209-4bf4-8d26-bb55c91bf143": {
       "name": "LoRA Strength",
@@ -424,7 +453,8 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 30
     },
     "da5daa66-9e37-46ce-af20-453f96108989": {
       "name": "Replace trigger words",
@@ -436,7 +466,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 31
     },
     "68d1960e-d9bb-4e3f-8546-a04ef4594ba4": {
       "name": "Fetch LoRA",
@@ -449,7 +480,8 @@
           "url": "11a42a81-d5f5-4c8a-8e6d-68b9b22af998"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 32
     },
     "d815b48a-8307-446a-841f-bda79f30243e": {
       "name": "Apply LoRA",
@@ -464,7 +496,8 @@
           "strength_model": "dee182b7-5209-4bf4-8d26-bb55c91bf143"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 33
     },
     "c59c489d-f293-470b-82c5-2261d4ee93ba": {
       "name": "Selected Model",
@@ -479,7 +512,8 @@
           "on_true": "d815b48a-8307-446a-841f-bda79f30243e"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 34
     },
     "aad5fe0a-b716-44ce-bc4c-2a1f80f648c2": {
       "name": "Denoise",
@@ -492,7 +526,8 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 35
     },
     "d9939b2c-9e2f-445b-8b30-c4b16b9043a2": {
       "name": "Image",
@@ -506,7 +541,8 @@
           "image": "fd722607-855d-42ca-94d3-56d69b3346f7"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 36
     }
   },
   "name": "Dunes at sunset",
@@ -520,7 +556,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795849366961,
+  "mtime": 1795958007993,
   "external": true,
   "sortMtime": 1795849346686
 }

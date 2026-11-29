@@ -141,7 +141,7 @@
       "description": "Describe the image to create.",
       "expression": {
         "value": {
-          "immediate": "A curvy young woman with curly red hair in a black one-piece swimsuit lounging on a striped sunbed by a Mediterranean pool, sunglasses pushed up, laughing, bright afternoon light.",
+          "immediate": "A curvy woman with curly red hair in a black one-piece swimsuit lounging on a striped sunbed by a Mediterranean pool, sunglasses pushed up, laughing, bright afternoon light.",
           "type": "text"
         }
       },
@@ -825,7 +825,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795948878849,
+  "mtime": 1795958042269,
   "external": true,
   "sortMtime": 1795948854281
 }

@@ -125,7 +125,7 @@
       "description": "Describe the image to create.",
       "expression": {
         "value": {
-          "immediate": "A young woman in a deep red sari with gold embroidery and small gold earrings on a palace terrace in Jaipur, her face clean and bare, soft evening light, pink sandstone arches behind her, looking into the lens, 85mm portrait, rich saturated colours.",
+          "immediate": "A woman in a deep red sari with gold embroidery and small gold earrings on a palace terrace in Jaipur, her face clean and bare, soft evening light, pink sandstone arches behind her, looking into the lens, 85mm portrait, rich saturated colours.",
           "type": "text"
         }
       },
@@ -556,7 +556,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795948844838,
+  "mtime": 1795958025110,
   "external": true,
   "sortMtime": 1795849398003
 }

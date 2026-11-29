@@ -125,7 +125,7 @@
       "description": "Describe the image to create.",
       "expression": {
         "value": {
-          "immediate": "A slim young woman with short platinum hair in a backless silk evening dress looking back over her bare shoulder at a rooftop party at dusk, city lights out of focus behind her, 85mm portrait.",
+          "immediate": "A slim woman with short platinum hair in a backless silk evening dress looking back over her bare shoulder at a rooftop party at dusk, city lights out of focus behind her, 85mm portrait.",
           "type": "text"
         }
       },
@@ -556,7 +556,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795948914261,
+  "mtime": 1795958057230,
   "external": true,
   "sortMtime": 1795948887766
 }
