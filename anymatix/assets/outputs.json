@@ -6,24 +6,10 @@
       "type": "image"
     }
   ],
-  "anymatix/autumn-forest.json": [
-    {
-      "item": "a54f78a6-9d59-4c53-99ce-03bfed24f522",
-      "hash": "3ff1b67acf0d25f716ec20bc2ea6e339ac221d37611a955ba31497faaa32dbb9",
-      "type": "image"
-    }
-  ],
   "anymatix/blue-hour-trench-coat.json": [
     {
       "item": "3b2c152c-d160-4030-b936-79ff5ffa6173",
       "hash": "bc28087227e77afdf04deda42a288037388dc69dfacf5b8d4497fea0d52908d1",
-      "type": "image"
-    }
-  ],
-  "anymatix/blue-hour.json": [
-    {
-      "item": "4e6d8089-30a4-4f80-97b3-cb35509360a3",
-      "hash": "57e98b07e77287136efcc2e56f8f46af8ec0cc22696077787e437ac51aba4a49",
       "type": "image"
     }
   ],
@@ -34,13 +20,6 @@
       "type": "image"
     }
   ],
-  "anymatix/cherry-blossom.json": [
-    {
-      "item": "a15aaab5-cede-4b53-bbe0-cf5fb3a2c6f0",
-      "hash": "4642d5dc27bf9edbde4245a8b7313eb23af0c10a01e5ddde731d876e809145f5",
-      "type": "image"
-    }
-  ],
   "anymatix/coast-road-convertible.json": [
     {
       "item": "4c691c0b-d298-467c-8ce8-5118353e50c2",
@@ -48,38 +27,10 @@
       "type": "image"
     }
   ],
-  "anymatix/coast-road.json": [
-    {
-      "item": "fb854b24-b370-4370-84bd-2f9c76c0582c",
-      "hash": "e88bbf2885d07e95dfd31618a981d68f5a5e68486d82b43ac2ed221d3a28c6af",
-      "type": "image"
-    }
-  ],
   "anymatix/dunes-at-sunset.json": [
     {
       "item": "d9939b2c-9e2f-445b-8b30-c4b16b9043a2",
       "hash": "d1f5277ced9750ca1ac8a1c95e9e387a6a53c8f207cdfd5f37218172b4f5192c",
-      "type": "image"
-    }
-  ],
-  "anymatix/festival-evening.json": [
-    {
-      "item": "96d5f18d-f41d-41f6-a038-cd4c6f1b036f",
-      "hash": "9b33137938ca8877d5e7e065b45919f4aae03ecc319364b5f5baf50e7eba8fc3",
-      "type": "image"
-    }
-  ],
-  "anymatix/first-snow.json": [
-    {
-      "item": "3a00db06-d137-4d96-99b6-74eb3d682028",
-      "hash": "b65c4c86d4375a5f393c1b8710a859ee9a18537591babd1679e9331182a4bd35",
-      "type": "image"
-    }
-  ],
-  "anymatix/golden-hour.json": [
-    {
-      "item": "2bad60ed-894a-491a-a8ae-ea659d83a3b7",
-      "hash": "5c4ab397c71cb9b271f85c791c959ca097b3a362c6959b2d054d22662619b92d",
       "type": "image"
     }
   ],
@@ -122,13 +73,6 @@
     {
       "item": "fa4e85cc-5901-4bda-b4cd-cba78ce2bd3e",
       "hash": "adb821d5beb6b15b202ba02c481d5286915b352aff418d2652c05c502c03bd32",
-      "type": "image"
-    }
-  ],
-  "anymatix/old-library.json": [
-    {
-      "item": "7e101f29-a38c-4c3b-a0b2-e98a57a91781",
-      "hash": "c9abbdd2c7c9d168ed42786613ae668203cda4851080fd1e6ba111af37f57073",
       "type": "image"
     }
   ],
@@ -192,13 +136,6 @@
     {
       "item": "98828b80-ad52-4e2e-a698-afb07cf0b76d",
       "hash": "eb7c48767fde09a2820e9278b51546c5c46072822ba24f7a77fca325bacdc3dd",
-      "type": "image"
-    }
-  ],
-  "anymatix/sundress-dance.json": [
-    {
-      "item": "c64afcf5-fb21-4108-b7b1-e6183d861226",
-      "hash": "60ef2606a447898723adc2d85e6fae9eb1e584cbfc8d31986870963faf782f88",
       "type": "image"
     }
   ],
