@@ -1,12 +1,16 @@
 {
+  "anymatix/autumn-forest-the-forester.json": "previews/autumn-forest-the-forester.png",
   "anymatix/autumn-forest.json": "previews/autumn-forest.png",
+  "anymatix/blue-hour-trench-coat.json": "previews/blue-hour-trench-coat.png",
   "anymatix/blue-hour.json": "previews/blue-hour.png",
+  "anymatix/cherry-blossom-kimono.json": "previews/cherry-blossom-kimono.png",
   "anymatix/cherry-blossom.json": "previews/cherry-blossom.png",
   "anymatix/coast-road.json": "previews/coast-road.png",
   "anymatix/dunes-at-sunset.json": "previews/dunes-at-sunset.png",
   "anymatix/greenhouse.json": "previews/greenhouse.png",
   "anymatix/harbour-wind.json": "previews/harbour-wind.png",
   "anymatix/lido-1970s.json": "previews/lido-1970s.png",
+  "anymatix/morning-caf-the-reader.json": "previews/morning-caf-the-reader.png",
   "anymatix/morning-caf.json": "previews/morning-caf.png",
   "anymatix/neon-rain.json": "previews/neon-rain.png",
   "anymatix/old-library.json": "previews/old-library.png",
@@ -20,7 +24,9 @@
   "anymatix/silk-scarf.json": "previews/silk-scarf.png",
   "anymatix/silver-gelatin.json": "previews/silver-gelatin.png",
   "anymatix/sundress-dance.json": "previews/sundress-dance.png",
+  "anymatix/sunset-dance.json": "previews/sunset-dance.png",
   "anymatix/turquoise-shallows.json": "previews/turquoise-shallows.png",
+  "anymatix/velvet-chair-the-collector.json": "previews/velvet-chair-the-collector.png",
   "anymatix/velvet-chair.json": "previews/velvet-chair.png",
   "anymatix/window-light.json": "previews/window-light.png"
 }

@@ -1,0 +1,831 @@
+{
+  "elements": {
+    "cccc847e-8775-4bd1-ace6-320f17163249": {
+      "name": "Resolution",
+      "label": "config",
+      "description": "Choose output size preset.",
+      "tags": [
+        "view:toolbar"
+      ],
+      "expression": {
+        "method": "Resolution2D",
+        "args": {
+          "preset": {
+            "value": {
+              "immediate": "manual",
+              "type": "start_resolution_preset"
+            }
+          },
+          "width": {
+            "value": {
+              "immediate": "832",
+              "type": "resolution"
+            }
+          },
+          "height": {
+            "value": {
+              "immediate": "1216",
+              "type": "resolution"
+            }
+          }
+        }
+      },
+      "folded": true,
+      "sortMtime": 1
+    },
+    "02ce8409-fa77-4fec-ab55-4b6917ae951b": {
+      "name": "Text Encoder",
+      "label": "advanced",
+      "description": "Text encoder download URL.",
+      "tags": [
+        "kind:text_encoders",
+        "base:krea-2",
+        "name:qwen3vl_4b_fp8_scaled"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/Krea-2/resolve/e5ea8b4dd7f38f348b138eb0fe29f92c0e367e96/text_encoders/qwen3vl_4b_fp8_scaled.safetensors",
+          "type": "url/text_encoders"
+        }
+      },
+      "folded": true,
+      "sortMtime": 2
+    },
+    "8a30fd6d-ed14-46b1-873e-ce2b85fe9049": {
+      "name": "Fetch Text Encoder",
+      "label": "advanced",
+      "description": "Download the text encoder.",
+      "expression": {
+        "method": "AnymatixFetcher",
+        "args": {
+          "url": "02ce8409-fa77-4fec-ab55-4b6917ae951b"
+        }
+      },
+      "folded": true,
+      "sortMtime": 3
+    },
+    "01f27dc6-6756-444b-9d0a-a902ed7d9156": {
+      "name": "Text Encoder Kind",
+      "label": "hidden",
+      "description": "Krea 2 reads its prompt through a Qwen3-VL encoder, which has to be loaded as krea2 rather than guessed from the file.",
+      "expression": {
+        "value": {
+          "immediate": "krea2",
+          "type": "cliptype"
+        }
+      },
+      "folded": true,
+      "sortMtime": 4
+    },
+    "deaad4ea-884f-4887-8f15-1c28b5947d32": {
+      "name": "Load Text Encoder",
+      "label": "advanced",
+      "description": "Load the text encoder.",
+      "expression": {
+        "method": "AnymatixCLIPLoader2",
+        "args": {
+          "clip_name": "8a30fd6d-ed14-46b1-873e-ce2b85fe9049",
+          "type": "01f27dc6-6756-444b-9d0a-a902ed7d9156"
+        }
+      },
+      "folded": true,
+      "sortMtime": 5
+    },
+    "74e899d2-c2d5-4fe5-857a-0e55551b0380": {
+      "name": "VAE",
+      "label": "advanced",
+      "description": "VAE download URL. Krea 2 shares the Qwen-Image VAE.",
+      "tags": [
+        "kind:vae",
+        "base:krea-2",
+        "name:qwen_image_vae"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/Krea-2/resolve/e5ea8b4dd7f38f348b138eb0fe29f92c0e367e96/vae/qwen_image_vae.safetensors",
+          "type": "url/vae"
+        }
+      },
+      "folded": true,
+      "sortMtime": 6
+    },
+    "23a1962a-beea-4af9-b3ce-911b8eabdedd": {
+      "name": "Fetch VAE",
+      "label": "advanced",
+      "description": "Download the VAE.",
+      "expression": {
+        "method": "AnymatixFetcher",
+        "args": {
+          "url": "74e899d2-c2d5-4fe5-857a-0e55551b0380"
+        }
+      },
+      "folded": true,
+      "sortMtime": 7
+    },
+    "f5a7752a-2d32-4234-8396-43490eadde17": {
+      "name": "Load VAE",
+      "label": "advanced",
+      "description": "Load the VAE.",
+      "expression": {
+        "method": "AnymatixVAELoader",
+        "args": {
+          "vae_name": "23a1962a-beea-4af9-b3ce-911b8eabdedd"
+        }
+      },
+      "folded": true,
+      "sortMtime": 8
+    },
+    "ff4522c2-a8ac-4c5b-995c-6b81655d69fc": {
+      "name": "Prompt",
+      "label": "basic",
+      "description": "Describe the image to create.",
+      "expression": {
+        "value": {
+          "immediate": "A portrait of a woman in her seventies with silver hair in a neat bun and a pale blue kimono among blooming cherry trees in Kyoto, petals drifting in soft spring light, a serene smile, every line of her face lit gently, 85mm, shallow depth of field.",
+          "type": "text"
+        }
+      },
+      "folded": true,
+      "sortMtime": 9
+    },
+    "a97be1d1-e7c6-4c14-9c08-1b24716d9573": {
+      "name": "Trigger Words",
+      "label": "advanced",
+      "description": "The words the LoRA adds to the prompt: Replace trigger words when it holds any, else the model's own.",
+      "expression": {
+        "method": "LoraTriggerWords",
+        "args": {
+          "lora": "4aaad896-527b-45d1-8dce-3004767b9892",
+          "replace": "d9f0c333-52d3-487c-a970-5fef7b5c06e6"
+        }
+      },
+      "folded": true,
+      "sortMtime": 10
+    },
+    "8055c735-3ea6-4fbd-9c99-35097db04f7d": {
+      "name": "Prompt with Trigger Words",
+      "label": "advanced",
+      "description": "The trigger words, then the prompt. The prompt itself is never rewritten.",
+      "expression": {
+        "method": "TextJoin",
+        "args": {
+          "first": "a97be1d1-e7c6-4c14-9c08-1b24716d9573",
+          "second": "6e53a160-419b-491a-9766-f50dfc2060ad"
+        }
+      },
+      "folded": true,
+      "sortMtime": 11
+    },
+    "23d56969-16e8-4ec9-8c1c-71a1092dc351": {
+      "name": "Selected Prompt",
+      "label": "advanced",
+      "description": "The prompt, with the LoRA's trigger words or not.",
+      "expression": {
+        "method": "Selector",
+        "args": {
+          "switch": "e18e3a9a-f861-45cd-a548-e9a07d2fa2cc",
+          "on_false": "6e53a160-419b-491a-9766-f50dfc2060ad",
+          "on_true": "8055c735-3ea6-4fbd-9c99-35097db04f7d"
+        }
+      },
+      "folded": true,
+      "sortMtime": 12
+    },
+    "ed96712b-55f2-4910-a6dc-387ba93b644d": {
+      "name": "Encode Prompt",
+      "label": "advanced",
+      "description": "Encode the prompt for sampling.",
+      "expression": {
+        "method": "CLIPTextEncode",
+        "args": {
+          "text": "23d56969-16e8-4ec9-8c1c-71a1092dc351",
+          "clip": "deaad4ea-884f-4887-8f15-1c28b5947d32"
+        }
+      },
+      "folded": true,
+      "sortMtime": 13
+    },
+    "ff3c81d3-617a-4fd8-bd4b-32de6100d992": {
+      "name": "Conditioning Zero Out",
+      "label": "advanced",
+      "description": "Create empty negative conditioning.",
+      "expression": {
+        "method": "ConditioningZeroOut",
+        "args": {
+          "conditioning": "ed96712b-55f2-4910-a6dc-387ba93b644d"
+        }
+      },
+      "folded": true,
+      "sortMtime": 14
+    },
+    "c448fbaa-dc7b-44b6-98db-eee417dcd9c0": {
+      "name": "Model",
+      "label": "config",
+      "description": "The model this card runs on. Krea 2 ships as a pair: RAW for training LoRAs, Turbo for generating. This is Turbo.",
+      "tags": [
+        "base:krea-2",
+        "kind:diffusion_model",
+        "name:krea2_turbo_fp8_scaled"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/Krea-2/resolve/e5ea8b4dd7f38f348b138eb0fe29f92c0e367e96/diffusion_models/krea2_turbo_fp8_scaled.safetensors",
+          "type": "url/diffusion_model"
+        }
+      },
+      "folded": true,
+      "sortMtime": 15
+    },
+    "1e69c106-6dc1-45ef-910e-86de36a68ceb": {
+      "name": "Fetch Model",
+      "label": "advanced",
+      "description": "Download the diffusion model.",
+      "expression": {
+        "method": "AnymatixFetcher",
+        "args": {
+          "url": "c448fbaa-dc7b-44b6-98db-eee417dcd9c0"
+        }
+      },
+      "folded": true,
+      "sortMtime": 16
+    },
+    "96ccdb59-fcbb-4d53-9f11-d4eb3d788299": {
+      "name": "Load Model",
+      "label": "advanced",
+      "description": "Load the diffusion model.",
+      "expression": {
+        "method": "AnymatixUNETLoader",
+        "args": {
+          "unet_name": "1e69c106-6dc1-45ef-910e-86de36a68ceb"
+        }
+      },
+      "folded": true,
+      "sortMtime": 17
+    },
+    "e18e3a9a-f861-45cd-a548-e9a07d2fa2cc": {
+      "name": "Style LoRA",
+      "label": "config",
+      "description": "Apply one of Krea's style LoRAs on top.",
+      "tags": [
+        "view:toolbar"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "false",
+          "type": "boolean"
+        }
+      },
+      "folded": true,
+      "sortMtime": 18
+    },
+    "4aaad896-527b-45d1-8dce-3004767b9892": {
+      "name": "Style LoRA URL",
+      "label": "advanced",
+      "description": "Style LoRA download URL. Krea ships nine: darkbrush, dotmatrix, kidsdrawing, neondrip, rainywindow, retroanime, softwatercolor, sunsetblur, vintagetarot. Swap the last part of the URL.",
+      "tags": [
+        "kind:lora",
+        "base:krea-2",
+        "view:toolbar",
+        "name:krea2_darkbrush"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/Krea-2/resolve/e5ea8b4dd7f38f348b138eb0fe29f92c0e367e96/loras/krea2_darkbrush.safetensors",
+          "type": "url/lora"
+        }
+      },
+      "folded": true,
+      "sortMtime": 19
+    },
+    "f436c8c8-6a62-4531-9731-998b9a28241b": {
+      "name": "Style Strength",
+      "label": "config",
+      "description": "How strongly the style is applied.",
+      "expression": {
+        "value": {
+          "immediate": "1",
+          "type": "strength"
+        }
+      },
+      "folded": true,
+      "sortMtime": 20
+    },
+    "d9f0c333-52d3-487c-a970-5fef7b5c06e6": {
+      "name": "Replace trigger words",
+      "label": "config",
+      "description": "Leave empty to use the model's own trigger words.",
+      "expression": {
+        "value": {
+          "immediate": "",
+          "type": "text"
+        }
+      },
+      "folded": true,
+      "sortMtime": 21
+    },
+    "e4349acd-dc4b-4ce9-8acc-6501da850f6d": {
+      "name": "Fetch Style LoRA",
+      "label": "advanced",
+      "description": "Download the style LoRA.",
+      "expression": {
+        "method": "AnymatixFetcher",
+        "args": {
+          "url": "4aaad896-527b-45d1-8dce-3004767b9892"
+        }
+      },
+      "folded": true,
+      "sortMtime": 22
+    },
+    "650327f7-f0d4-4143-8e5b-15c7fad0393f": {
+      "name": "Apply Style LoRA",
+      "label": "advanced",
+      "description": "Apply the style LoRA to the model.",
+      "expression": {
+        "method": "AnymatixLoraLoaderModelOnly",
+        "args": {
+          "model": "96ccdb59-fcbb-4d53-9f11-d4eb3d788299",
+          "lora_name": "e4349acd-dc4b-4ce9-8acc-6501da850f6d",
+          "strength_model": "f436c8c8-6a62-4531-9731-998b9a28241b"
+        }
+      },
+      "folded": true,
+      "sortMtime": 23
+    },
+    "1424216b-b567-4e46-95fe-19d1aa96eeff": {
+      "name": "Selected Model",
+      "label": "advanced",
+      "description": "The model, with the style LoRA applied or not.",
+      "expression": {
+        "method": "Selector",
+        "args": {
+          "switch": "e18e3a9a-f861-45cd-a548-e9a07d2fa2cc",
+          "on_false": "96ccdb59-fcbb-4d53-9f11-d4eb3d788299",
+          "on_true": "650327f7-f0d4-4143-8e5b-15c7fad0393f"
+        }
+      },
+      "folded": true,
+      "sortMtime": 24
+    },
+    "689d1e75-5a95-4301-bc3e-6593caae1954": {
+      "name": "Batch Size",
+      "label": "hidden",
+      "description": "Deprecated and hidden. Several images per run share one address, so the card can only show one of them and you cannot choose which. Run again instead — each run gives a new seed.",
+      "expression": {
+        "value": {
+          "immediate": "1",
+          "type": "count"
+        }
+      },
+      "folded": true,
+      "sortMtime": 25
+    },
+    "1d480d7b-a635-45c7-bd89-97304f410f48": {
+      "name": "Empty Latent Image",
+      "label": "advanced",
+      "description": "Create the starting latent image.",
+      "expression": {
+        "method": "EmptySD3LatentImage",
+        "args": {
+          "width": {
+            "id": "cccc847e-8775-4bd1-ace6-320f17163249",
+            "slot": "width"
+          },
+          "height": {
+            "id": "cccc847e-8775-4bd1-ace6-320f17163249",
+            "slot": "height"
+          },
+          "batch_size": "689d1e75-5a95-4301-bc3e-6593caae1954"
+        }
+      },
+      "folded": true,
+      "sortMtime": 26
+    },
+    "9039b5ee-f97a-445c-95fd-60746051e262": {
+      "name": "Seed",
+      "label": "config",
+      "description": "Controls random variation.",
+      "expression": {
+        "value": {
+          "immediate": "2960354695",
+          "type": "seed"
+        }
+      },
+      "folded": true,
+      "sortMtime": 27
+    },
+    "0fa02b5b-bd0b-4aa8-8901-a9c91a4b2544": {
+      "name": "Steps",
+      "label": "config",
+      "description": "Number of sampling steps. Eight is what the distillation was trained for; more does not add detail.",
+      "expression": {
+        "value": {
+          "immediate": "8",
+          "type": "count"
+        }
+      },
+      "folded": true,
+      "sortMtime": 28
+    },
+    "3a45f27d-6e6c-4ffe-bdcf-7344ee0da240": {
+      "name": "Guidance",
+      "label": "advanced",
+      "description": "Distilled models run without classifier-free guidance. Raising this burns the image rather than sharpening it.",
+      "expression": {
+        "value": {
+          "immediate": "1",
+          "type": "cfg"
+        }
+      },
+      "folded": true,
+      "sortMtime": 29
+    },
+    "5854d8c3-61cc-415b-82e8-b44026226485": {
+      "name": "Sampler",
+      "label": "advanced",
+      "description": "Sampling algorithm.",
+      "expression": {
+        "value": {
+          "immediate": "euler",
+          "type": "sampler"
+        }
+      },
+      "folded": true,
+      "sortMtime": 30
+    },
+    "f231a448-5227-4434-9fee-566cb2301927": {
+      "name": "Scheduler",
+      "label": "advanced",
+      "description": "Sampling schedule.",
+      "expression": {
+        "value": {
+          "immediate": "simple",
+          "type": "scheduler"
+        }
+      },
+      "folded": true,
+      "sortMtime": 31
+    },
+    "0bbb520e-6727-4df2-ad3a-46627d8d14f8": {
+      "name": "Denoise",
+      "label": "advanced",
+      "description": "How strongly to redraw the latent.",
+      "expression": {
+        "value": {
+          "immediate": "1",
+          "type": "strength"
+        }
+      },
+      "folded": true,
+      "sortMtime": 32
+    },
+    "272b2594-747a-48cf-9961-c13e58f1d61c": {
+      "name": "Sample Latents",
+      "label": "advanced",
+      "description": "Generate the image latents.",
+      "expression": {
+        "method": "KSampler",
+        "args": {
+          "model": "1424216b-b567-4e46-95fe-19d1aa96eeff",
+          "positive": "ed96712b-55f2-4910-a6dc-387ba93b644d",
+          "negative": "ff3c81d3-617a-4fd8-bd4b-32de6100d992",
+          "latent_image": "1d480d7b-a635-45c7-bd89-97304f410f48",
+          "seed": "9039b5ee-f97a-445c-95fd-60746051e262",
+          "steps": "0fa02b5b-bd0b-4aa8-8901-a9c91a4b2544",
+          "cfg": "3a45f27d-6e6c-4ffe-bdcf-7344ee0da240",
+          "sampler_name": "5854d8c3-61cc-415b-82e8-b44026226485",
+          "scheduler": "f231a448-5227-4434-9fee-566cb2301927",
+          "denoise": "0bbb520e-6727-4df2-ad3a-46627d8d14f8"
+        }
+      },
+      "folded": true,
+      "sortMtime": 33
+    },
+    "f07bc0de-0808-4a61-8663-d32e63108868": {
+      "name": "Image",
+      "label": "basic",
+      "description": "Generated image.",
+      "tags": [],
+      "expression": {
+        "method": "VAEDecode",
+        "args": {
+          "samples": "272b2594-747a-48cf-9961-c13e58f1d61c",
+          "vae": "f5a7752a-2d32-4234-8396-43490eadde17"
+        }
+      },
+      "folded": true,
+      "sortMtime": 34
+    },
+    "546d3699-72b6-43b6-a4f8-7595dd7c03c0": {
+      "name": "Enhance Prompt",
+      "label": "config",
+      "description": "Let the text encoder rewrite your prompt before generating.",
+      "tags": [
+        "view:toolbar"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "false",
+          "type": "boolean"
+        }
+      },
+      "folded": true,
+      "sortMtime": 35
+    },
+    "0cdac818-f04b-4645-89c8-3164c95be1ae": {
+      "name": "Enhance Instructions",
+      "label": "advanced",
+      "description": "How the model is told to rewrite the prompt.",
+      "expression": {
+        "value": {
+          "immediate": "You expand a short image description into a fuller one for an image model.\n\nKeep every subject, action, colour and spatial relation the user wrote, and add nothing they did not imply — no extra people, animals or props. Fill in what they left open: light, setting, framing, lens. If they named a medium (photograph, painting, sketch, render), keep that medium. If they asked for visible text, repeat it in quotes, exactly. If their prompt is already detailed, polish it instead of expanding it.\n\nAnswer with one paragraph of description and nothing else: no lists, no preamble, no explanation of what you did.",
+          "type": "text"
+        }
+      },
+      "folded": true,
+      "sortMtime": 36
+    },
+    "ce19bbef-e007-41a2-9d3a-7c5bdf0e6011": {
+      "name": "Enhance Separator",
+      "label": "hidden",
+      "expression": {
+        "value": {
+          "immediate": "\n\nUser's input:\n\n",
+          "type": "text"
+        }
+      },
+      "folded": true,
+      "sortMtime": 37
+    },
+    "351772e5-b50b-4b9d-aa8e-d1cc6785d2c2": {
+      "name": "Enhance Input",
+      "label": "advanced",
+      "description": "Instructions and prompt, as the model reads them.",
+      "expression": {
+        "method": "StringConcatenate",
+        "args": {
+          "string_a": "0cdac818-f04b-4645-89c8-3164c95be1ae",
+          "string_b": "ff4522c2-a8ac-4c5b-995c-6b81655d69fc",
+          "delimiter": "ce19bbef-e007-41a2-9d3a-7c5bdf0e6011"
+        }
+      },
+      "folded": true,
+      "sortMtime": 38
+    },
+    "a579d365-1cd0-4ac2-b218-9e89f6bcd3b0": {
+      "name": "Enhance Length",
+      "label": "advanced",
+      "description": "Longest prompt the rewrite may produce, in tokens.",
+      "expression": {
+        "value": {
+          "immediate": "512",
+          "type": "count"
+        }
+      },
+      "folded": true,
+      "sortMtime": 39
+    },
+    "69d63409-90ed-4783-a5ff-9673870e2926": {
+      "name": "Enhance Thinking",
+      "label": "hidden",
+      "expression": {
+        "value": {
+          "immediate": "true",
+          "type": "boolean"
+        }
+      },
+      "folded": true,
+      "sortMtime": 40
+    },
+    "d3e1dbb6-2247-4225-85bc-d6cb1bda0c8f": {
+      "name": "Enhance Sampling",
+      "label": "hidden",
+      "expression": {
+        "value": {
+          "immediate": "on",
+          "type": "text"
+        }
+      },
+      "folded": true,
+      "sortMtime": 41
+    },
+    "73ab024c-37ac-462e-b439-fee4faad6c71": {
+      "name": "Enhanced Prompt",
+      "label": "advanced",
+      "description": "The rewritten prompt.",
+      "expression": {
+        "method": "TextGenerate",
+        "args": {
+          "clip": "deaad4ea-884f-4887-8f15-1c28b5947d32",
+          "prompt": "351772e5-b50b-4b9d-aa8e-d1cc6785d2c2",
+          "max_length": "a579d365-1cd0-4ac2-b218-9e89f6bcd3b0",
+          "thinking": "69d63409-90ed-4783-a5ff-9673870e2926",
+          "sampling_mode": "d3e1dbb6-2247-4225-85bc-d6cb1bda0c8f"
+        }
+      },
+      "folded": true,
+      "sortMtime": 42
+    },
+    "6e53a160-419b-491a-9766-f50dfc2060ad": {
+      "name": "Prompt Used",
+      "label": "basic",
+      "description": "The text the image was actually generated from.",
+      "tags": [
+        "view:output"
+      ],
+      "expression": {
+        "method": "Selector",
+        "args": {
+          "switch": "546d3699-72b6-43b6-a4f8-7595dd7c03c0",
+          "on_false": "ff4522c2-a8ac-4c5b-995c-6b81655d69fc",
+          "on_true": {
+            "id": "73ab024c-37ac-462e-b439-fee4faad6c71",
+            "slot": "generated_text"
+          }
+        }
+      },
+      "folded": true,
+      "sortMtime": 43
+    },
+    "63d0960c-be26-4d60-8bfe-9299ac50d377": {
+      "name": "Style LoRA: dotmatrix",
+      "label": "hidden",
+      "description": "Carried so the LoRA switch can offer it without opening the Models manager. Trigger word: monochrome stippling style.",
+      "tags": [
+        "hidden",
+        "kind:lora",
+        "base:krea-2",
+        "name:krea2_dotmatrix"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/Krea-2/resolve/e5ea8b4dd7f38f348b138eb0fe29f92c0e367e96/loras/krea2_dotmatrix.safetensors",
+          "type": "url/lora"
+        }
+      },
+      "folded": true,
+      "sortMtime": 44
+    },
+    "5cd6ec10-2bd3-40c1-bedd-1b8e668bf949": {
+      "name": "Style LoRA: kidsdrawing",
+      "label": "hidden",
+      "description": "Carried so the LoRA switch can offer it without opening the Models manager. Trigger word: naive expressive sketch style.",
+      "tags": [
+        "hidden",
+        "kind:lora",
+        "base:krea-2",
+        "name:krea2_kidsdrawing"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/Krea-2/resolve/e5ea8b4dd7f38f348b138eb0fe29f92c0e367e96/loras/krea2_kidsdrawing.safetensors",
+          "type": "url/lora"
+        }
+      },
+      "folded": true,
+      "sortMtime": 45
+    },
+    "f5155454-9f17-4343-9696-0a3542e96b6b": {
+      "name": "Style LoRA: neondrip",
+      "label": "hidden",
+      "description": "Carried so the LoRA switch can offer it without opening the Models manager. Trigger word: textured abstract style.",
+      "tags": [
+        "hidden",
+        "kind:lora",
+        "base:krea-2",
+        "name:krea2_neondrip"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/Krea-2/resolve/e5ea8b4dd7f38f348b138eb0fe29f92c0e367e96/loras/krea2_neondrip.safetensors",
+          "type": "url/lora"
+        }
+      },
+      "folded": true,
+      "sortMtime": 46
+    },
+    "ff8fa671-16be-45c1-af34-67ffb6e0bc66": {
+      "name": "Style LoRA: rainywindow",
+      "label": "hidden",
+      "description": "Carried so the LoRA switch can offer it without opening the Models manager. Trigger word: rainy window style.",
+      "tags": [
+        "hidden",
+        "kind:lora",
+        "base:krea-2",
+        "name:krea2_rainywindow"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/Krea-2/resolve/e5ea8b4dd7f38f348b138eb0fe29f92c0e367e96/loras/krea2_rainywindow.safetensors",
+          "type": "url/lora"
+        }
+      },
+      "folded": true,
+      "sortMtime": 47
+    },
+    "c7b25f98-d194-4496-ade8-a1ba2b3e0616": {
+      "name": "Style LoRA: retroanime",
+      "label": "hidden",
+      "description": "Carried so the LoRA switch can offer it without opening the Models manager. Trigger word: purple retro anime style.",
+      "tags": [
+        "hidden",
+        "kind:lora",
+        "base:krea-2",
+        "name:krea2_retroanime"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/Krea-2/resolve/e5ea8b4dd7f38f348b138eb0fe29f92c0e367e96/loras/krea2_retroanime.safetensors",
+          "type": "url/lora"
+        }
+      },
+      "folded": true,
+      "sortMtime": 48
+    },
+    "966039ab-65a2-4f6e-80a4-c1894fb4f4a9": {
+      "name": "Style LoRA: softwatercolor",
+      "label": "hidden",
+      "description": "Carried so the LoRA switch can offer it without opening the Models manager. Trigger word: art deco watercolor style.",
+      "tags": [
+        "hidden",
+        "kind:lora",
+        "base:krea-2",
+        "name:krea2_softwatercolor"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/Krea-2/resolve/e5ea8b4dd7f38f348b138eb0fe29f92c0e367e96/loras/krea2_softwatercolor.safetensors",
+          "type": "url/lora"
+        }
+      },
+      "folded": true,
+      "sortMtime": 49
+    },
+    "ad602fef-6d90-4c35-88af-df340f91f0c9": {
+      "name": "Style LoRA: sunsetblur",
+      "label": "hidden",
+      "description": "Carried so the LoRA switch can offer it without opening the Models manager. Trigger word: ethereal motion blur style.",
+      "tags": [
+        "hidden",
+        "kind:lora",
+        "base:krea-2",
+        "name:krea2_sunsetblur"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/Krea-2/resolve/e5ea8b4dd7f38f348b138eb0fe29f92c0e367e96/loras/krea2_sunsetblur.safetensors",
+          "type": "url/lora"
+        }
+      },
+      "folded": true,
+      "sortMtime": 50
+    },
+    "16ead817-9117-46b8-8cb6-0e55169d06a5": {
+      "name": "Style LoRA: vintagetarot",
+      "label": "hidden",
+      "description": "Carried so the LoRA switch can offer it without opening the Models manager. Trigger word: vintage tarot style.",
+      "tags": [
+        "hidden",
+        "kind:lora",
+        "base:krea-2",
+        "name:krea2_vintagetarot"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/Krea-2/resolve/e5ea8b4dd7f38f348b138eb0fe29f92c0e367e96/loras/krea2_vintagetarot.safetensors",
+          "type": "url/lora"
+        }
+      },
+      "folded": true,
+      "sortMtime": 51
+    },
+    "cb84cdb6-c4d8-4d85-9abc-a210c50efaad": {
+      "name": "Image",
+      "description": "Generated image.",
+      "tags": [
+        "view:output"
+      ],
+      "expression": {
+        "method": "ViewImage",
+        "args": {
+          "image": "f07bc0de-0808-4a61-8663-d32e63108868"
+        }
+      },
+      "folded": true,
+      "sortMtime": 52
+    }
+  },
+  "name": "Cherry blossom, kimono",
+  "tags": [
+    "quality:5",
+    "speed:4",
+    "is:simple"
+  ],
+  "guide": "# Krea 2\n\nPictures with a natural photographic look, without having to ask for one. Reach for it when the result should look like a photograph. It also works with LoRAs, the add-ons that bring in a style or a recurring character. Runs on mid-size machines.\n\n**Why this one** — the photographic result comes for free: you do not have to\nprompt \"cinematic, 35mm, natural skin\" to stop it looking like a render. It\nalso ships more built-in apparatus than any other card here — nine style\nLoRAs (darkbrush, dotmatrix, kidsdrawing, neondrip, rainywindow, retroanime,\nsoftwatercolor, sunsetblur, vintagetarot) and a prompt enhancer\nthat rewrites a short line into a full description before sampling.\n\n**Why not** — it is a turbo checkpoint at Guidance 1, so as with z-image there\nis no adherence dial and no negative prompt; it is rated a step slower than\nz-image, and eight steps of a larger model is the slower half of that trade.\nIt is a bigger download (its own fp8 checkpoint plus a Qwen3-VL text encoder\nplus the Qwen-Image VAE). And the base leans photographic: illustration is\navailable here, but only through a **Style LoRA** — pick one and put its\ntrigger word at the front of the prompt, or the picture drifts back towards a\nphotograph.\n\n## How to prompt it\n\nWrite sentences, not tags. Krea 2 was trained on described images, so\n\"masterpiece, best quality, 8k\" does nothing; describing the light does a lot.\n\nA useful order:\n\n1. **who or what** — the subject, concretely\n2. **where** — the setting in a phrase\n3. **light** — the single biggest lever on how expensive the image looks\n4. **camera** — \"50mm\", \"f/1.8\", \"shot from below\"\n\n## Why there is no slow mode\n\nKrea 2 ships as two checkpoints meant to work together: RAW, a full-step model\nat fifty-two steps, and Turbo, distilled to eight. Krea's own advice is to train\nLoRAs on RAW and generate on Turbo — RAW is a training base, not a quality\nsetting you switch to. This card is Turbo, which is also the only configuration\nComfy publishes a stock ComfyUI workflow for.\n\nSo Guidance stays at 1. The model is distilled to run without classifier-free\nguidance; raising it burns the image instead of sharpening prompt adherence.\nChange the words instead.\n\n## Style LoRAs\n\nKrea publishes nine trained styles. The card points at `darkbrush`; the others\nare `dotmatrix`, `kidsdrawing`, `neondrip`, `rainywindow`, `retroanime`,\n`softwatercolor`, `sunsetblur` and `vintagetarot`. Change the last part of the\nStyle LoRA URL to switch. They are trained on RAW and carry over to Turbo\nunchanged. 0.8 is a good weight — Krea's own sheet says 1.0, and at 1.0 the\nstyle starts writing the composition too.\n\nEach style also has a **trigger word**, and the LoRA underperforms without it.\nType it in **Replace trigger words** (shown once Style LoRA is on) and it\ngoes in front of the prompt by itself — these styles carry no trigger words the\napp can look up, so the box starts empty:\n\n| LoRA | Trigger |\n|---|---|\n| darkbrush | monochrome ink wash style |\n| dotmatrix | monochrome stippling style |\n| kidsdrawing | naive expressive sketch style |\n| neondrip | textured abstract style |\n| rainywindow | rainy window style |\n| retroanime | purple retro anime style |\n| softwatercolor | art deco watercolor style |\n| sunsetblur | ethereal motion blur style |\n| vintagetarot | vintage tarot style |\n\nAll nine are offered by the LoRA switch on the Style LoRA URL card, so you\nswitch style without opening the Models manager.\n\n## Prompt Enhance\n\n**Enhance Prompt** hands your text to the text encoder — Qwen3VL-4B, the same\nmodel that encodes the prompt, so nothing extra is downloaded or loaded — and\ngenerates a longer, more concrete version of it before the image is made. Krea\n2 answers detail, so a one-line prompt usually gains from it and a written\nparagraph usually does not.\n\nWhatever the sampler actually read comes back as **Prompt Used**, next to the\nimage. With the switch off it is your own text, unchanged.\n\n**Enhance Instructions** is the wording the rewrite is asked to follow: keep the\nuser's subjects and colours, invent nothing, answer with one paragraph. Edit it\nif you want a different house style. **Enhance Length** caps how long the\nrewrite may run.\n\nThe rewrite costs one short language-model pass before sampling, and it is\nskipped entirely — not merely ignored — when the switch is off.\n\n## What to turn first\n\n- **Seed** — rerun before you touch anything else.\n- **Style LoRA** — the fastest way to change the whole feel of a result.\n- **Steps** — eight is what the distillation was trained for. More does not add\n  detail; it just costs time.\n",
+  "subtitle": "Krea 2",
+  "mainTag": "library",
+  "default": false,
+  "collapsed": true,
+  "mtime": 1795951973079,
+  "external": true,
+  "sortMtime": 1795951953904
+}
