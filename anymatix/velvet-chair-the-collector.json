@@ -18,13 +18,13 @@
           },
           "width": {
             "value": {
-              "immediate": "832",
+              "immediate": "1344",
               "type": "resolution"
             }
           },
           "height": {
             "value": {
-              "immediate": "1216",
+              "immediate": "2048",
               "type": "resolution"
             }
           }
@@ -825,7 +825,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795951993418,
+  "mtime": 1796230816791,
   "external": true,
   "sortMtime": 1795951980883
 }

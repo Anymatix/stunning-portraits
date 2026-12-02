@@ -18,13 +18,13 @@
           },
           "width": {
             "value": {
-              "immediate": "832",
+              "immediate": "1344",
               "type": "resolution"
             }
           },
           "height": {
             "value": {
-              "immediate": "1216",
+              "immediate": "2048",
               "type": "resolution"
             }
           }
@@ -406,7 +406,7 @@
       "description": "Controls random variation.",
       "expression": {
         "value": {
-          "immediate": "2960354695",
+          "immediate": "1786159038",
           "type": "seed"
         }
       },
@@ -825,7 +825,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795948926170,
+  "mtime": 1796232121934,
   "external": true,
   "sortMtime": 1795948898837
 }
